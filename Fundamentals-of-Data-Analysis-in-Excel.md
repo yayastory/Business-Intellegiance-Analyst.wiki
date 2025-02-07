@@ -78,6 +78,8 @@ So the gross profit for rows where the condition did not match will essentially 
 So if we change the store to B.C or D, we can see this logic is relfected in our reculation.  This is a great to analyze our data. They allow us to take ranges of data as input to quickly and effectly analyze our data.
 ![image](https://github.com/user-attachments/assets/273f95f0-3a46-4694-a723-6d10f6d0c38c)
 
+### Defining Variables- LET()
+
 
 
 
