@@ -72,5 +72,7 @@ The issues:
 
 ##  Power Query
 ### What is power query
+power query can connect to a wide range of data sources and apply hundreds of different transformations by previewing data and select transformations with the user interface. These data transformation capabilities are common across all data sources. The power query editor allows us to apply and record the transformations that we need simply by interacting with a familiar set of tools, the ribbon, menus, buttons and other interactive components. 
 
+One of the strengths of power query is that shaping our data is not a one off and it is repeatable. When using power query to access and transform data, we define a repeatable process or a query that can be easily refreshed in the future to get up to data from our data source.
 
