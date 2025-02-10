@@ -79,6 +79,35 @@ So if we change the store to B.C or D, we can see this logic is relfected in our
 ![image](https://github.com/user-attachments/assets/273f95f0-3a46-4694-a723-6d10f6d0c38c)
 
 ### Defining Variables- LET()
+=if(D2*E2-D2*F2>0,D2*E2-D2*F2,"nOT Profitable")
+但是缺点在于：如果想更改某一个税率，就不得不得记得更新这两个地方。最好的办法就是： only update it once
+![image](https://github.com/user-attachments/assets/6b18a681-f34c-4e1f-ae47-56c2c9b5f11d)
+
+Let公式的好处就是，可以define a 变量 叫called profit，然后refer to到这个变量twice
+=LET(Profit,D2*E2-D2*F2, IF(Profit>0,Profit,"Not profitable"))
+![image](https://github.com/user-attachments/assets/9b7277a1-2daa-44f5-a695-a549bc95461b)
+
+### Defining Names -Name Manager
+we can use names for things like a constant in a cell, a range of cells, or even a function and a table
+![image](https://github.com/user-attachments/assets/6522993f-e15b-48c3-830e-29c072ca8780)
+
+用一种更简单的方法就是：直接命名这个单元格
+![image](https://github.com/user-attachments/assets/2f3bc231-0112-4e09-8ead-3a10b55348b0)
+然后退回到公式，直接输入进去 =E2*(1+Frowth_Rate)
+![image](https://github.com/user-attachments/assets/976de4e5-7357-434b-ba29-7155a2dcbb4c)
+
+第二种是直接将这一列进行命名
+![image](https://github.com/user-attachments/assets/0b633983-869c-4ea1-a980-857d9681729f)
+举个例子：=SUM(Profitability)
+![image](https://github.com/user-attachments/assets/0aec948f-ae57-4b9b-b321-b968429f2a69)
+
+不管是点哪里，只要在name box那里点击，都能导航到对应的单元格
+![image](https://github.com/user-attachments/assets/946d4acf-a56f-4eef-89e6-5f2df8744f3b)
+
+在这里可以看到所有的：
+![image](https://github.com/user-attachments/assets/1f00cd06-87bb-46c0-a024-199d7119268f)
+
+
 
 
 
