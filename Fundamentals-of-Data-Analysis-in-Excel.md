@@ -181,6 +181,37 @@ we can use names for things like a constant in a cell, a range of cells, or even
 另外就是看left，然后返回值
 ![image](https://github.com/user-attachments/assets/1e467127-fef7-48bc-8e03-5781934e995e)
 
+（5）如果只需要取中间的部分，就用Mid function
+=Mid(K2,3,2)
+![image](https://github.com/user-attachments/assets/230cb841-f56c-435a-a347-4f74c9d5f174)
+
+### Working with Date Values
+代表2个日期之间相隔多少天“d“，如果改成m就是月
+=DATEIF(D2,D3,"d")
+![image](https://github.com/user-attachments/assets/7088599e-c808-43da-8d44-8a8710dec452)
+””
+另一个相同功能的是YEARFRAC function，这个可以看中间的天数的比例
+=YEARFRAC(D2,D3)
+![image](https://github.com/user-attachments/assets/7575a3ba-43b6-4b9f-89c9-5d67208f617e)
+
+从日期中单纯选取年份,也可以换成=Month（D3）
+=year（D3）
+![image](https://github.com/user-attachments/assets/89b8aac6-4508-4976-a1be-ab66a0335c77)
+
+从日期中选取某个月里的最后一天
+=EOMONTH(D2,0）
+![image](https://github.com/user-attachments/assets/447c3cce-9caa-44c4-8aeb-d597ba7f02d8)
+
+换成-1后，代表前一个月
+=EOMONTH(D2,-1）
+![image](https://github.com/user-attachments/assets/d1db0988-c6d6-43d3-9bb8-949d2b0e6e94)
+
+这个表示the day of the week that this date is
+![image](https://github.com/user-attachments/assets/10603c8e-fb59-416d-bb7a-7380fe06efd9)
+
+
+
+
 
 
 
