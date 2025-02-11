@@ -104,9 +104,27 @@ we can use names for things like a constant in a cell, a range of cells, or even
 不管是点哪里，只要在name box那里点击，都能导航到对应的单元格
 ![image](https://github.com/user-attachments/assets/946d4acf-a56f-4eef-89e6-5f2df8744f3b)
 
-在这里可以看到所有的：
+在这里可以看到所有的name：
 ![image](https://github.com/user-attachments/assets/1f00cd06-87bb-46c0-a024-199d7119268f)
 
+
+### Defining Functions - LAMBDA()
+=S2*E2-D2*F2
+![image](https://github.com/user-attachments/assets/08eb91f3-a0e2-48ab-9479-a5187eef0ef3)
+
+关于这个function的用法路逻辑：
+=LAMBDA(Volume,Price,Cost,Volume*Price-Volume*Cost)(D3,E3,F3)
+![image](https://github.com/user-attachments/assets/43ac0d3e-6495-4c2d-b357-ba1ed1074c23)
+
+改进：
+1.复制这部分：
+![image](https://github.com/user-attachments/assets/adf6d07f-f3fa-40b6-9f28-d19e2a2e15ab)
+2.打开ribbon
+![image](https://github.com/user-attachments/assets/d5f4a4b2-56c7-41d6-a7fd-d8b82e5be37f)
+3.命名-粘贴之前的公式
+![image](https://github.com/user-attachments/assets/4268b865-9c38-49bd-9789-355d2b7610c8)
+4. =CalcProfit(D4,E4,F4)
+![image](https://github.com/user-attachments/assets/5d123646-d495-485c-bd28-25c0cf004e18)
 
 
 
