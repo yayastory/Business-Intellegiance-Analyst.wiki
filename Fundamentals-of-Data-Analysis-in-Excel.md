@@ -126,6 +126,60 @@ we can use names for things like a constant in a cell, a range of cells, or even
 4. =CalcProfit(D4,E4,F4)
 ![image](https://github.com/user-attachments/assets/5d123646-d495-485c-bd28-25c0cf004e18)
 
+## Transform Data
+### Text to Columns
+1.选中
+![image](https://github.com/user-attachments/assets/2819c3c6-806a-4cc7-87bd-ffd5bbe6b0f3)
+
+2.选delimited
+![image](https://github.com/user-attachments/assets/1aaee9a9-fc01-42b5-bc4f-9f7f56b1437e)
+
+3.进行切割预览
+![image](https://github.com/user-attachments/assets/01903c7a-5d5f-4474-a0c2-3a348e012b5c)
+
+4.这里可以对切割后的内容进行format的改变
+![image](https://github.com/user-attachments/assets/3ccba90b-de15-4714-bc9f-d288907d52be)
+
+5.这是切割后的：
+![image](https://github.com/user-attachments/assets/d6d6edd0-1a68-4c46-aafd-5271bb012132)
+
+### Removing Duplicate Values
+将重复的去除，有两种选项，第一种：
+![image](https://github.com/user-attachments/assets/06181f5c-648b-48d7-9395-74b621b05f23)
+步骤：
+![image](https://github.com/user-attachments/assets/5798a720-4f0d-43f4-bc90-bc5a0d0b0d32)
+![image](https://github.com/user-attachments/assets/d20ebcff-2b94-4147-ac15-713f04981930)
+
+第二种：选中全部
+![image](https://github.com/user-attachments/assets/a0b9e97d-95dc-46f1-bb7c-652ae73d195b)
+
+### String Functions for Text Values
+（1）在单元格中加元素
+![image](https://github.com/user-attachments/assets/85916e8e-9fce-448d-96e0-9045955fd42b)
+=CONCAT(F2,"-",G2)
+![image](https://github.com/user-attachments/assets/11e56ed1-6c89-49f2-9f4a-3e24dacfd3e7)
+![image](https://github.com/user-attachments/assets/2758873a-2ace-468f-b4e4-ca2194d89718)
+同样也可以自己选：
+![image](https://github.com/user-attachments/assets/6202474a-74e2-4415-8785-beece2214e41)
+
+（2）去除white space用Trim function
+=TRIM(E2)
+![image](https://github.com/user-attachments/assets/7cf89e90-8f36-4d24-829d-d5b3b83d9547)
+
+(3)替换公式 SUBSTITUTE
+=SUBSTITUTE(K2,"-",":")
+![image](https://github.com/user-attachments/assets/0ffb91c8-f410-46dd-bd36-9c5165d336aa)
+![image](https://github.com/user-attachments/assets/c97f0168-aa26-41e2-b5c8-23074c8e1d75)
+
+也可以直接替换里面的文字：
+=SUBSTITUTE(B2,"Nail","Box of Nails")
+![image](https://github.com/user-attachments/assets/bf33afbf-12e9-4926-bf62-afae50fed259)
+
+(4)Len function主要用于看有多少个字符
+=LEN(B2)
+![Uploading image.png…](）
+另外就是看left，然后返回值
+![image](https://github.com/user-attachments/assets/1e467127-fef7-48bc-8e03-5781934e995e)
 
 
 
