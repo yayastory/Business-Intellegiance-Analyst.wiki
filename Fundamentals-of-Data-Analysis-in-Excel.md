@@ -209,9 +209,76 @@ we can use names for things like a constant in a cell, a range of cells, or even
 这个表示the day of the week that this date is
 ![image](https://github.com/user-attachments/assets/10603c8e-fb59-416d-bb7a-7380fe06efd9)
 
+### Looking Up Data - VLOOKUP()
+=VLOOKUP(C2,$I$3:$K$7,2,False)
+* $I:$K:这里指的是范围，而且被锁定
+* 2：代表范围内的第2列（注意是列）
+![image](https://github.com/user-attachments/assets/abcdcede-653b-4780-83b3-7e62c218588e)
 
+关于处理NA：
+![image](https://github.com/user-attachments/assets/8267d873-54b8-404c-90ec-45d504c7916d)
 
+继续锁定region，但是当拖动公式是，需要注意的是需要将引用锁定在这一列上，所以需要将前面的C列固定住：
+=VLOOKUP($C2,$I$3:$K$7,2,False)
+![image](https://github.com/user-attachments/assets/570db253-8116-4d75-af7d-d7e5f9ba6d0b)
 
+然后向右边拖动公式：
+=VLOOKUP($C2,$I$3:$K$7,3,False)
+![image](https://github.com/user-attachments/assets/5aeeccf3-d0b6-41a2-acab-d6109d640370)
+
+### Using HLOOKUP() with VLOOKUP()
+注意要把寻找的区域的表头也包含进去
+**=HLOOKUP(F15,$J:$L,2,FALSE)**
+* $J:$L 要注意把区域anchor住
+* 2代表第2行
+![image](https://github.com/user-attachments/assets/2f2d1c70-46a8-4b0c-9e5a-935a23380602)
+
+做完后也可以drag the value down
+![image](https://github.com/user-attachments/assets/e87c1eee-680e-421d-bcfd-9514f64d1a21)
+
+但如果放其他的value，然后drag就会发现不起作用
+![image](https://github.com/user-attachments/assets/c5407b21-0d83-40a0-874d-20b0fe4462fe)
+
+所以为了让这个表格更为danamic：
+（1）增加一个input cell在表格中 Row 2
+![image](https://github.com/user-attachments/assets/c3c8a1c1-9dc6-48f5-bbfc-8acff878ee7e)
+（2）将公式里的hard code对应的，并anchor住
+=HLOOKUP(F15,$J$2:$L$8,2,FALSE)换成=HLOOKUP(F15,$J$2:$L$8,$H$13,FALSE)
+![image](https://github.com/user-attachments/assets/6aaf2e1e-4eb5-4c15-82e4-0bfb8b048130)
+这样在变动任何一个数字的时候，就都能自动更新了
+![image](https://github.com/user-attachments/assets/a4332754-748c-496f-8694-83da19363a16)
+
+但是如果只用变动Row 2或者Row 3，依然还是不够变动得更动态，所以继续：
+（1）新建一个region，并且copy左边的一列：
+![image](https://github.com/user-attachments/assets/1917d8aa-b4f6-450c-863d-50888b6e664d)
+
+（2）单元格H2里，第3列=VLOOKUP($C2,$J$3:$L$7,3,False)的3换成HLOOKUP(H1,$J$2:$L$8,7,FALSE)
+H1代表搜索表头H1 Region
+$J$2:$L$8代表想在整个Lookup Table里搜寻
+7代表the row that we want to retrieve is row 7我们要检索的行是第 7 行,到目前为止，我们一直忽略了这一底层数据
+False代表我们想要其match
+就变成=VLOOKUP($C2,$J$3:$L$7,HLOOKUP(H1, $J$2:$L$8,7,FALSE),False)
+但是要注意的是记得把表头也anchor住：
+就变成**=VLOOKUP($C2,$J:$L,HLOOKUP($H, $J:$L,7,FALSE),False)**
+
+![image](https://github.com/user-attachments/assets/3f3ecff5-d9e4-45d2-9b21-191289d45ddb)
+
+最后一步就是也往下drag
+
+![image](https://github.com/user-attachments/assets/fce6ec02-52f2-4f49-9f89-602e56434b80)
+
+这样做的好处是：
+（1）即使现在变动表头，依然还是能动态变化：
+
+![image](https://github.com/user-attachments/assets/70512f05-8072-4046-9dc6-010e3ee7b935)
+
+（2）在搜索表里增加1列，依然还是不影响数据的变动，这是因为一起使用VLOOKUP和Hlookup公式可以帮助搭建一个强大的动态方案（在rource table增加额外的信息）
+
+注意：在搜索表里增加列之后，要注意更新最下面一行的数据
+
+![image](https://github.com/user-attachments/assets/0952cade-ea8a-46f3-ab62-7dde44b8dada)
+
+### Looking Up Data - INDEX() & MATCH()
 
 
 
