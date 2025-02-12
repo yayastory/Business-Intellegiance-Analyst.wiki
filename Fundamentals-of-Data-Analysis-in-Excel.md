@@ -280,6 +280,51 @@ False代表我们想要其match
 
 ### Looking Up Data - INDEX() & MATCH()
 
+**=INDEX(数据范围，row index,column index)**
+
+=INDEX(L3:N8,1,1)
+
+![image](https://github.com/user-attachments/assets/e91a0c5c-2187-4cfa-be9a-bfe7c4437310)
+
+然后分别建立索引：因此通过搜寻lookup 表，with a row and a column index,  we can retrieve all of the different values of our lookup table.
+
+=INDEX($L$3:$N$8,$K13,L$12)
+
+注意：
+
+* 固定住范围
+* 列固定，航固定
+
+![image](https://github.com/user-attachments/assets/6883d6d8-0d58-449b-9112-71df4ec5b7e6)
+
+**Match function的用法**
+
+The MATCH function returns the relative position of a value in a range of data MATCH 函数返回一个值在数据范围中的相对位置
+
+这里return 的结果是目标cell 在lookup table当中的相对位置。
+
+**=MATCH(C2,$L:$L,0)**
+
+注意：
+
+* 这里只固定住了1列
+* 0代表准确对应
+
+![image](https://github.com/user-attachments/assets/5e0b4586-a859-4479-bf12-b19519d7d97d)
+
+最后的输出结果：
+
+![image](https://github.com/user-attachments/assets/d6063309-d7e4-43f6-9479-f0c684b31f37)
+
+现在讲index和MATCH 两个结合在一起用：
+
+=INDEX($L$3:$N$7,MATCH(C2,$L$3:$L$7,0),MATCH($J$1,$L$2:$N$2,0))
+
+解释：
+
+![image](https://github.com/user-attachments/assets/b6db01a3-16c8-46f3-9fa3-cd3e7e4b7214)
+
+
 
 
 
