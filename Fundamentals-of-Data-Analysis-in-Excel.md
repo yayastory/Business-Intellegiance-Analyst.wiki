@@ -322,7 +322,21 @@ The MATCH function returns the relative position of a value in a range of data M
 
 解释：
 
+* $L:$N 代表查询队列，lookup array
+* 第二个变量是行索引，用MATCH，而我们想
+* > match的value是store，也就是单元格C2作为第一个变量，而第二个变量where we want to look for the store is the first column of our lookup table L3:L7.，第3个变量是0代表return an exact match
+* 而第三个变量，我们用column index，也是用MATCH
+> MATCH(锁定$J$1是表头,寻找的锁定范围是$L$2:$N$2,0)
+
 ![image](https://github.com/user-attachments/assets/b6db01a3-16c8-46f3-9fa3-cd3e7e4b7214)
+
+这是最后的输出结果：
+
+![image](https://github.com/user-attachments/assets/786f1ea6-a3b7-4ce3-b2e7-10a3f2b5eeb0)
+
+运用这个方法，我们也可以变动表头，比如变为District，所有的value都会改变
+
+![image](https://github.com/user-attachments/assets/994d8cbb-a867-4367-944e-a7524c4df02a)
 
 
 
