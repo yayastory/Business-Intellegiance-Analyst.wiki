@@ -338,8 +338,42 @@ The MATCH function returns the relative position of a value in a range of data M
 
 ![image](https://github.com/user-attachments/assets/994d8cbb-a867-4367-944e-a7524c4df02a)
 
+### Dealing with Errors - IFNA() & IFERROR()
 
+we can wrap the Vlookup function with IFNA.
 
+=IFNA(VLOOKUP($C10,$L$3:$N$7,2,FALSE),"UNKNOWN DISTRICT")
+
+![image](https://github.com/user-attachments/assets/6a53b377-5a8f-47ea-9cd8-44c841e0a4ba)
+
+新建一列，然后使用iferror
+
+如果不是NA，可以用IFERROR
+
+=IFERROR(E5/D5,"Incorrect Volume")
+
+![image](https://github.com/user-attachments/assets/3993014e-6721-45e7-914d-437a18adb183)
+
+### Chapter Review
+
+![image](https://github.com/user-attachments/assets/d05ffa51-72ba-447d-8878-2be8e127175c)
+
+## Excel Tables
+
+### Excel Tables
+
+(1) use contrl+T 来建一个表
+![image](https://github.com/user-attachments/assets/6afc836e-fca3-4386-bfd9-2f9e231208a6)
+
+通过建这个表，新增加的行和列都可以自动format
+
+### Calculated Columns in Excel Tables
+
+![image](https://github.com/user-attachments/assets/cd3638b0-8406-4028-af7f-f2e192b9c0ac)
+
+这节lesson主要讲的都是基础的东西
+
+![image](https://github.com/user-attachments/assets/b8756ebe-a5d3-46bc-bc01-9cc6ba487546)
 
 
 
