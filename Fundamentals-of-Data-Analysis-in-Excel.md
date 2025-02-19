@@ -373,7 +373,51 @@ we can wrap the Vlookup function with IFNA.
 
 这节lesson主要讲的都是基础的东西
 
-![image](https://github.com/user-attachments/assets/b8756ebe-a5d3-46bc-bc01-9cc6ba487546)
+通过用图表进行自动填充格式后，这里的@ 代表 only referrencing this single line
+
+![image](https://github.com/user-attachments/assets/d639fb87-2ce9-45a0-8713-202b718e000b)
+
+这里要学的主要是将右边的表格内容匹配自动填进去
+
+![image](https://github.com/user-attachments/assets/90b965a4-999a-41b2-96a8-ec1d1bbe2271)
+
+所以这里用的是VLOOKUP
+
+=VLOOKUP(找到要匹配的值，检索范围，检索范围中第几列，要exact匹配FALSE)
+
+
+![image](https://github.com/user-attachments/assets/f84528b4-55c1-4c14-bc9e-e86468f0c183)
+
+但是出现问题，会有一些NA，如何解决呢？因为没有固定区域，所以导致范围区间按顺序在变动中：
+
+![image](https://github.com/user-attachments/assets/9398263f-a95a-4243-a6cc-4890fa50efb8)
+
+像这样，区域就固定了
+
+> =VLOOKUP([@Faculty],$P:$Q,2,FALSE)
+
+![image](https://github.com/user-attachments/assets/56cc9e01-49e3-481a-8f46-7a1f47a7963f)
+
+给右边的小表格命名
+
+![image](https://github.com/user-attachments/assets/31acbe92-288f-414c-97ce-cf5786df0275)
+
+这样就可以给自己的公式直接换成表格的名字了，会发现换掉的时候，自动就框选了范围
+
+> =VLOOKUP([@Faculty],Department_lookup,2,FALSE)
+
+![image](https://github.com/user-attachments/assets/d5a1c8a5-585a-4d94-8cac-c6b85551bb25)
+
+### Special Item Specifiers in Excel Tables
+
+在表格里直接算：
+
+> =ROWS(Student_Grades[#Data])
+
+> =COLUMNS(Student_Grades[#Headers])
+
+
+
 
 
 
