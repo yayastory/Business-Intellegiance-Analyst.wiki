@@ -416,8 +416,203 @@ we can wrap the Vlookup function with IFNA.
 
 > =COLUMNS(Student_Grades[#Headers])
 
+如果像将某一列的所有array放下来，就用（但是我的并没有所有都列出来）：
+> =Student_Grades[StudentID]
+
+如果只针对该cell对应的studentID
+> =Student_Grades[@StudentID]
+
+![image](https://github.com/user-attachments/assets/d6ddea02-4844-4e3b-85e9-c281afae608b)
+
+### Power Query - Introduction
+
+选中表格中的任意一处，然后打开power query
+
+![image](https://github.com/user-attachments/assets/e9135feb-5080-4789-90ae-46939f9841d1)
+
+这个界面是打开setting的
+
+![image](https://github.com/user-attachments/assets/3c2f9493-d0b5-475a-9e3e-5c2820ca5430)
 
 
+这里可以对table进行命名
+
+![image](https://github.com/user-attachments/assets/0b5abf30-8712-440d-bd0a-5fa80d79a43c)
+
+完成这一步，需要将其load back 回去
+
+![image](https://github.com/user-attachments/assets/12001b62-cc41-4a35-9eaa-35a15fcdec2f)
+
+![image](https://github.com/user-attachments/assets/ea8a5b0b-4dfa-4033-b1e5-02b3cc6a024b)
+
+![image](https://github.com/user-attachments/assets/7ef005fa-aa08-43d6-9dd3-bec1c7222daf)
+
+### Power Query - Group & Aggregate Data
+
+1.新的导入来源
+
+![image](https://github.com/user-attachments/assets/0ed9debb-cc73-4cb2-ae04-6df9452a70ad)
+
+2.重新命名
+
+![image](https://github.com/user-attachments/assets/def391f5-df01-4d29-b337-e2c04d6b06e4)
+
+3.移除第二列（右键点选删除后，可以在右边的bar看到操作过的步骤）
+
+![image](https://github.com/user-attachments/assets/1d48a37b-764b-4086-b78e-f53cbbf199e9)
+
+4.选中后开始分组
+
+![image](https://github.com/user-attachments/assets/ea8c6e18-ee95-412f-8be6-08d9e37162ce)
+
+![image](https://github.com/user-attachments/assets/bb8c646e-6e98-40df-90f3-d89694543c1b)
+
+![image](https://github.com/user-attachments/assets/071ed123-17b2-4891-8612-742205b55edb)
+
+5.排个序后导出到table中
+
+![image](https://github.com/user-attachments/assets/27cb0098-5556-4304-9b83-c08394457e5c)
+
+![image](https://github.com/user-attachments/assets/e10e3392-ba44-45b0-b0c6-206d851e8273)
+
+从这里可以看到过程：
+
+![image](https://github.com/user-attachments/assets/04c483f1-5bdb-48c6-96ce-4e0adc4fe442)
+
+从这里可以直接打开：
+
+![image](https://github.com/user-attachments/assets/1639b8b7-8af4-4262-b4bf-fddf489158e8)
+
+### Linked Data Types
+
+You can dynamically create information that is related to these data types and is refreshable as this information changes and updates. 
+
+Two ex of linked data types in excel are stocks and geography.
+
+1.将地名链接到地图（我自己的excel不起作用）
+
+（1）首先将这部分高亮，然后data-地理
+![image](https://github.com/user-attachments/assets/4de31dcf-5279-4de4-931b-892e2becebc8)
+
+（2）在右边新增加一列population
+
+![image](https://github.com/user-attachments/assets/5dd0b101-c1d7-44ec-a741-94584d22f0fc)
+
+![image](https://github.com/user-attachments/assets/e93effe8-9f5d-471d-be2e-daa9be56e004)
+
+第二种方式是直接就能直接插入：
+
+![image](https://github.com/user-attachments/assets/66072935-e74b-4cdf-afbb-a3c05898411b)
+
+### Expand Power Query Data with Linked Data Types
+
+1.先链接上外部股票市场的数据
+
+![image](https://github.com/user-attachments/assets/0860faa9-33dc-4ac8-950b-28cc01b5616b)
+
+2.输入网址 https://ca.finance.yahoo.com/world-indices
+
+![image](https://github.com/user-attachments/assets/2c8d9a9d-7a0a-41df-870b-ead4e6411662)
+
+3.选择transform data 并rename our query to stocks
+
+![image](https://github.com/user-attachments/assets/01ba3259-3200-4a72-9681-8e3e4b76bd8c)
+
+![image](https://github.com/user-attachments/assets/5456b393-dc75-4f07-b29e-73deed158350)
+
+4.rename
+
+![image](https://github.com/user-attachments/assets/8382c25f-e218-4a77-a6b3-26a4b3ba1e88)
+
+5.移除多于的
+
+6.text after delimiter
+
+![image](https://github.com/user-attachments/assets/365d8ce5-fda6-41df-bcc1-cf36b243bebe)
+
+![image](https://github.com/user-attachments/assets/a70e7f22-51f6-4c9d-b358-16eff4586fbf)
+
+7.进行fliter，移除blank及增加筛选条件
+
+![image](https://github.com/user-attachments/assets/f0515132-60b0-4807-a1fa-727eef0e301b)
+
+![image](https://github.com/user-attachments/assets/bea75b53-5d90-4630-ab13-d02c1e6fed9c)
+
+![image](https://github.com/user-attachments/assets/46a97d0f-98ea-4e0d-ae02-8dc97f526c0e)
+
+8.开始filter第2列的条件
+
+选中
+
+![image](https://github.com/user-attachments/assets/1d99e271-cb18-431c-a4cd-e04dec3f25b8)
+
+打开条件：
+
+![image](https://github.com/user-attachments/assets/4949b972-0b53-4f41-8b4e-7ea61b1bc34e)
+
+keep top 5 rows：
+
+选中后：
+
+![image](https://github.com/user-attachments/assets/eea57976-0051-4676-af3f-f60f1985c9c5)
+
+![image](https://github.com/user-attachments/assets/6236341b-69d3-4286-aa7b-f3feacb24f1c)
+
+reorder：
+
+![image](https://github.com/user-attachments/assets/c81e8f89-47f3-4ad7-b173-6b5ab10f519c)
+
+导出
+
+![image](https://github.com/user-attachments/assets/735c40e4-499b-41bf-aa00-f08e33221c82)
+
+![image](https://github.com/user-attachments/assets/97357dd4-0664-4c2d-a4bc-cde3720d89b2)
+
+9.选中后选择stock的类型
+
+![image](https://github.com/user-attachments/assets/cc59f015-2659-4e24-8146-5accb879d406)
+
+但是发现里面有一个并没有被识别出来的，因此需要采取以下步骤:
+
+![image](https://github.com/user-attachments/assets/68aa6b3c-ac67-4cf8-ac47-fc10a4ad1858)
+
+link上之后可以增加相应的想加的东西：
+
+![image](https://github.com/user-attachments/assets/0cd13b8a-9b6a-42cc-8376-80ed3c21cb7f)
+
+### Linked Data Types as a Power Query Source
+
+This is a great option if we want to quickly generate some additional information for a dimension table in our workbook data model. Instead of sourcing this information from somewhere else, we can quickly generate this information from inside of excel. so we will use this data table as a data source for a new query.
+
+![image](https://github.com/user-attachments/assets/2507ad9f-6933-4e7b-a4e2-dabbc04086b9)
+
+但是当选完之后发现是error
+
+![image](https://github.com/user-attachments/assets/1829257a-3402-43aa-9f88-d7f37a0654ea)
+
+出现这样的原因是： we can see the first column is what contains the linked data type of geography. One drawback of pairing power query with linked data types is that power query cannot interpret columns that have  been set as linked data types. 
+
+所以我们可以新建一个与第一列相同的列
+
+![image](https://github.com/user-attachments/assets/a192212f-c733-4f08-a617-89ad7aa8b2e5)
+
+然后再进行链接：移除第一列，并将name那一列移到前面
+
+![image](https://github.com/user-attachments/assets/aab0ccea-10a3-4ccc-92ae-d33b4a997421)
+
+并重新rname
+
+![image](https://github.com/user-attachments/assets/d3556512-32ad-44bd-ba77-d36b6358b4be)
+
+By this way, we are able to load this query to a table, to the workbook data model, where we could join it to information from other sources, or we could continue with our analysis.
+
+### Chapter Review - Excel Tables
+
+![image](https://github.com/user-attachments/assets/bff16a2b-95d5-43c3-9baf-2ec329797074)
+
+## Dynamic Arrays
+### Chapter Introduction - Dynamic Arrays
+![image](https://github.com/user-attachments/assets/adefe19e-fc8a-4b2f-bb0f-08ee6f6c98d9)
 
 
 
