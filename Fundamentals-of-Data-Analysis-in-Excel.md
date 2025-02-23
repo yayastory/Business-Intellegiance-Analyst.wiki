@@ -614,6 +614,9 @@ By this way, we are able to load this query to a table, to the workbook data mod
 ### Chapter Introduction - Dynamic Arrays
 ![image](https://github.com/user-attachments/assets/adefe19e-fc8a-4b2f-bb0f-08ee6f6c98d9)
 
+这里可以直接放一整列
+
+
 
 
 
