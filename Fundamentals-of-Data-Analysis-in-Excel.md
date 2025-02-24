@@ -614,7 +614,71 @@ By this way, we are able to load this query to a table, to the workbook data mod
 ### Chapter Introduction - Dynamic Arrays
 ![image](https://github.com/user-attachments/assets/adefe19e-fc8a-4b2f-bb0f-08ee6f6c98d9)
 
-这里可以直接放一整列
+（1）可以用一整列来减
+
+> =C3:C12-E3:E12
+
+![image](https://github.com/user-attachments/assets/6fa08ae0-6df8-401f-b1db-2a183c7ada9b)
+
+(2)也可以直接乘
+
+> =H4:H8*I3:K3
+
+![image](https://github.com/user-attachments/assets/90f1e14c-a98b-4de1-845b-8ccc483e2548)
+
+
+(3)SEQUENCE function
+
+> =SEQUENCE(变量1 number of row we want,column，the number of what we start, how much we want to increase from this starting number in each row)
+> =SEQUENCE(5,1,5000,1000)
+
+![image](https://github.com/user-attachments/assets/1cb7dd4c-7d92-4d87-af2d-35732246a5db)
+
+同样，对税率也进行
+> =SEQUENCE(1,3,0.05,0.05)
+![image](https://github.com/user-attachments/assets/107993cb-de91-4984-a7e4-69d07ca0ce5b)
+
+对空着的cell 进行填充
+
+> =H14#*I13#
+
+![image](https://github.com/user-attachments/assets/fa909a24-3a56-412f-920f-0850083820f3)
+
+![image](https://github.com/user-attachments/assets/2dd6ebb3-fd02-4035-9339-a38b84029d01)
+
+### Dynamic Array Functions
+(1)FILTER(总的范围，要筛选的范围)
+> =FILTER(总的范围，要筛选的范围)
+
+![image](https://github.com/user-attachments/assets/442b73a0-87c6-4964-ab98-5a7e99668490)
+
+![image](https://github.com/user-attachments/assets/b772f691-9d81-467e-83e3-b383e68d983f)
+
+（2）UNIQUE function
+> =UNIQUE()
+
+![image](https://github.com/user-attachments/assets/93d917b6-d3db-4e23-b1f2-ae8e967654cf)
+
+紧接着对这列数据进行排序
+
+> =SORT(UNIQUE(进行排序的范围))
+
+（3）AVERAGEIFS(
+=AVERAGEIFS(范围，)
+![image](https://github.com/user-attachments/assets/a8c496d0-8da9-4434-954f-7e34bd1c4b4e)
+
+![image](https://github.com/user-attachments/assets/bb32d984-56be-4abd-a760-099c20b1ec48)
+
+![image](https://github.com/user-attachments/assets/099ce21a-1456-4801-bf22-60ea10c19fcd)
+
+但是如果在源数据行新增加1行时，发现在avergae并没有更新，因为hard code I3:I11并没有更新
+
+> 因此决定要把这部分变成动态的把I3:I11改成I3#
+
+![image](https://github.com/user-attachments/assets/88db00ba-a360-41c0-92ab-3a9c365cb2eb)
+
+### XLOOKUP()
+
 
 
 
