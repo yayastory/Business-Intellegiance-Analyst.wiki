@@ -697,3 +697,25 @@ Xlookup is a flexible function, as it allows us to look up and return values fro
 ![image](https://github.com/user-attachments/assets/90202491-3340-43ba-ac94-5578a6fe7084)
 
 ![image](https://github.com/user-attachments/assets/da53a4b0-ce76-444e-a827-cf1d088ed825)
+
+用XLOOKUP可以将另一个表里的内容更新到对应的表里：
+
+注意：一开始要用@进行框架化，其次是固定住F2和G2列，这样当G列的rate变动时，D列也自动变动
+
+![image](https://github.com/user-attachments/assets/d053f4f7-36bb-4720-aeec-1c74c844b922)
+
+![image](https://github.com/user-attachments/assets/f9b6c800-729b-49b0-917c-a97e0e77fa91)
+
+检查：可以看到当自己随机在最后面加一列的时候，序号2的地方自动更新且增加一个random数字，同时又更新到序号4
+
+![image](https://github.com/user-attachments/assets/93f9a08f-31d1-41ae-adf2-edff224ffbb1)
+
+### Chapter Review - Dynamic Arrays
+
+![image](https://github.com/user-attachments/assets/1b2270aa-deff-4c8c-b832-c3c3c59837be)
+
+## Pivot Tables
+
+### Chapter Introduction - Pivot Tables
+
+![image](https://github.com/user-attachments/assets/7d4325cb-b16a-4103-959a-ba94b4393aad)
