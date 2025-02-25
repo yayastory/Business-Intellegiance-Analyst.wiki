@@ -679,9 +679,21 @@ By this way, we are able to load this query to a table, to the workbook data mod
 
 ### XLOOKUP()
 
+Xlookup is a flexible function, as it allows us to look up and return values from both a vertical and horizontal array, while using the same function.
 
+> =unique(来源）【可恶，我的excel没有这个】
+![image](https://github.com/user-attachments/assets/fcc926f6-59be-40ca-87f9-9bf2d906c983)
 
+![image](https://github.com/user-attachments/assets/33f4002a-a76e-4094-a613-5c27206720ce)
 
+> =RANDARRAY(COUNT(Source_Data_GL3[GL Account]),1,0.1,0.9)
 
+![image](https://github.com/user-attachments/assets/305ca04f-9210-4c2d-ad64-cee7ac53e99e)
 
+![image](https://github.com/user-attachments/assets/e0bcd4b1-c9ef-4e3d-afc6-e52deca08282)
 
+![image](https://github.com/user-attachments/assets/b1244952-1315-4a33-bddc-215474e8552f)
+
+![image](https://github.com/user-attachments/assets/90202491-3340-43ba-ac94-5578a6fe7084)
+
+![image](https://github.com/user-attachments/assets/da53a4b0-ce76-444e-a827-cf1d088ed825)
