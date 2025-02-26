@@ -719,3 +719,64 @@ Xlookup is a flexible function, as it allows us to look up and return values fro
 ### Chapter Introduction - Pivot Tables
 
 ![image](https://github.com/user-attachments/assets/7d4325cb-b16a-4103-959a-ba94b4393aad)
+
+### Summarize Data with a PivotTable
+
+![image](https://github.com/user-attachments/assets/a2dc1d10-9d45-4114-ad60-37b471ff942f)
+
+### Update & Sort a PivotTable
+
+![image](https://github.com/user-attachments/assets/d91e6426-4f50-4b1a-9c77-96d59a987812)
+
+### PivotTable Analyze Options
+
+1.name
+
+![image](https://github.com/user-attachments/assets/e33b13f5-16f4-4deb-94a2-c4b6b7c5ea77)
+
+![image](https://github.com/user-attachments/assets/431d7ee6-9988-452b-b0fc-568f23da4dab)
+
+![image](https://github.com/user-attachments/assets/29977ef6-4c62-4b2d-8ade-cdf95d7e630d)
+
+2.format
+
+![image](https://github.com/user-attachments/assets/02da78e9-1fb9-4a16-8cb2-9b759600a024)
+
+3.group
+
+把需要group的全选中后点group
+
+![image](https://github.com/user-attachments/assets/7dcf0212-31d4-4173-bba1-e1f6dc62579b)
+
+4.change the data source
+
+1.首先会发现当新加入某一行的时候，pivot table并没有更新，因此需要refresh
+
+![image](https://github.com/user-attachments/assets/abd965bc-d2c1-497a-8a3e-92eca1566c21)
+
+刷新后就能看到自己刚刚加进去的了
+
+2.如果一开始并不知道要用什么pivot table，可以查看recommendation
+
+![image](https://github.com/user-attachments/assets/09b56bfa-f1d1-4b03-9d77-f43de4b7874e)
+
+3.对这个面板的介绍
+
+![image](https://github.com/user-attachments/assets/eeb74098-953c-421e-aa7e-15f5d63161a7)
+
+### PivotTable Design Options
+
+![image](https://github.com/user-attachments/assets/50f3f024-0220-4448-b913-60f5d3c33acc)
+
+### Filtering with Slicers & Timelines
+
+![image](https://github.com/user-attachments/assets/5ba21b02-99bd-4aa7-a8a4-8dc954cba37b)
+
+![image](https://github.com/user-attachments/assets/ba9a4c8f-24ac-4c5b-8359-0ae7eaf46bd7)
+
+![image](https://github.com/user-attachments/assets/d19f4fbb-f6b5-4ba2-9e17-03f5071cbc2a)
+
+通过选择slicer，pivot table就可以进行自动筛选，就不用在最上面自己点选了
+
+![image](https://github.com/user-attachments/assets/c65a49b9-f6c1-49c6-acbc-aa8b28138a78)
+
