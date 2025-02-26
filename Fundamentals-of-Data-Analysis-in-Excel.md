@@ -780,3 +780,163 @@ Xlookup is a flexible function, as it allows us to look up and return values fro
 
 ![image](https://github.com/user-attachments/assets/c65a49b9-f6c1-49c6-acbc-aa8b28138a78)
 
+2.Timeline can only take a date field as input. As opposed to buttons, we cn drag a slider across the time period of our data and drill up or down to different granularity of date data, from years all the way down to days.
+
+![image](https://github.com/user-attachments/assets/7368ba74-14d0-4ba5-a5e3-e66c1bcbfeab)
+
+可以看到，如果只是drag year，就可以根据时间点进行筛选
+![image](https://github.com/user-attachments/assets/976c25c9-3ddb-4cfa-b48f-8a0bbf4d0699)
+
+### Pivot Charts
+先改变pivote table里的内容
+![image](https://github.com/user-attachments/assets/7402f108-5938-417c-a9d3-d7e5f95c63e0)
+
+然后我们可以看到，旁边的label就变了：
+
+![image](https://github.com/user-attachments/assets/2c4f5ab5-fd84-4619-a0c4-f113da80c02f)
+
+可以看到，也可以进行改变：
+
+![image](https://github.com/user-attachments/assets/dd7c2791-fbe6-435d-9b73-587d43026795)
+
+### Analyze Data - Ideas in Excel
+
+![image](https://github.com/user-attachments/assets/a3c31002-0265-4d38-a956-62f10889ce4c)
+
+### Power Pivot
+在case里会做
+
+## Visualize data
+### Chapter Introduction - Visualize Data in Excel
+### Excel Visuals
+
+![image](https://github.com/user-attachments/assets/75fa282a-ffe5-442f-8a06-af0f28f4510d)
+
+### Dashboard Preview
+
+![image](https://github.com/user-attachments/assets/13572bd8-1296-4063-a67e-5094e27c41f7)
+
+### Net Earnings Waterfall
+
+![image](https://github.com/user-attachments/assets/2c70f227-06eb-4689-bb3d-335a499425df)
+
+下一步需要右键单击挨个设置成 set as total
+
+![image](https://github.com/user-attachments/assets/37b5002e-1751-4811-9bf6-503475157b17)
+
+![image](https://github.com/user-attachments/assets/db2cc0c1-ca8a-4753-b072-404f1d13a820)
+
+These totals are not being added or taken away from the waterfall effect, they are just their own total here.
+
+**其实从图里可以看出来先由revenue被cogs减，然后得到Gross profit,然后再继续呗后面的费用剪，最后得到Net Earnings**
+**we deduct all of our expenses, and we arrive at our Net Earnings**.
+
+下一步就是编辑format：
+
+![image](https://github.com/user-attachments/assets/b05fd71b-7a6c-441f-b1c9-9dd4733495f0)
+
+改变后还有记得标注变成thousands
+
+![image](https://github.com/user-attachments/assets/aea19b28-602e-4ae4-8c4c-fc5d7a8949a0)
+
+### Combo Chart - Cash Flow & Cash Balance
+
+![image](https://github.com/user-attachments/assets/87ea5dd8-f128-4118-ab83-071fe5133357)
+
+可以得到这样的图：
+
+we are stacking the 3 components of the cash flow statement. Operations, investing and financing, and our overall cash balance is a line.
+
+![image](https://github.com/user-attachments/assets/75fac08f-36d9-4287-8017-cb8a51040ae3)
+
+下一步是formate：
+
+（1）把角标放在最底下：
+
+![image](https://github.com/user-attachments/assets/d04b5960-a895-4a24-9ff9-dd507679c92f)
+
+![image](https://github.com/user-attachments/assets/6e92ce5d-6ef2-4857-9324-ae94b3a1e28b)
+
+（2）把数值改成thousands
+
+![image](https://github.com/user-attachments/assets/08fa9ab3-b7e9-46d3-93f6-e1fa303b5148)
+
+然后把多出来的delete，反正也不需要，最后记得在header上把000标注上
+
+（3）最后把series的名称也标注好：
+
+![image](https://github.com/user-attachments/assets/8fd0f471-c2fb-418d-b1ee-8af4c2d964c5)
+
+![image](https://github.com/user-attachments/assets/fc0b1e90-8d8f-4169-a75b-3b44d1e18bf0)
+
+（4）把里面元素的颜色改变一下
+
+![image](https://github.com/user-attachments/assets/ee1f5995-50ff-4b10-86fe-9eba7ec3984e)
+
+（5）最后就是把line和header的chart title删掉
+
+![image](https://github.com/user-attachments/assets/43a7fd6f-fe52-4e01-a3ae-9a2a93952f5c)
+
+（6）把bar靠近一点，就把数值改小一点
+
+![image](https://github.com/user-attachments/assets/ca457e67-8400-4367-b19e-fb7783cd38f8)
+
+（7）把整张图标的border改成no line
+
+![image](https://github.com/user-attachments/assets/621a54af-cfee-4a58-8f75-391d9cb9f8a1)
+
+### Bullet Chart - Introduction
+### Creating Bullet Chart
+
+（1）先坐business 1 的
+
+![image](https://github.com/user-attachments/assets/aac9f682-54c4-4220-af32-e920102116d9)
+
+（2）选择switch column
+
+![image](https://github.com/user-attachments/assets/11413ac1-d5cd-497f-b791-e6474605a0ba)
+
+![image](https://github.com/user-attachments/assets/4601a1f7-7cbd-4217-a9e1-5e9e94055055)
+
+(3)对里面的bar更改颜色：分别给这三个level上色，最后再把最后一个变成蓝色
+
+![image](https://github.com/user-attachments/assets/a0459743-6204-4668-8b18-d96e3918c225)
+
+（4）删掉grid并且把间距改成0
+
+![image](https://github.com/user-attachments/assets/14286c72-61a8-4063-ba9e-9dfb122b820b)
+
+（5）resize整理往上drag，删除tittle和legendandvalues
+
+![image](https://github.com/user-attachments/assets/e103831c-f776-4798-9f7d-a2ee9636e5f7)
+
+（6）更改百分比，改成1.0
+
+![image](https://github.com/user-attachments/assets/05c31a32-17ef-4cc2-ab5f-05ceb2275c5e)
+
+（7）增加data label并改颜色及inside end
+
+![image](https://github.com/user-attachments/assets/8a8f3c42-e5e2-4a62-b248-2097804b39f4)
+
+![image](https://github.com/user-attachments/assets/fa8fb508-f9f5-4baa-a97f-14e190c46b93)
+
+（8）最后把border 变成no并resize
+
+### Formatting Bullet Chart
+
+（1）可以按住ctrl D进行duplicate，而无需重新继续做
+
+![image](https://github.com/user-attachments/assets/d080e09d-6521-4a4b-a2cf-f8b2249ea76b)
+
+（2）选中第二个，然后再把范围直接拖曳
+
+![image](https://github.com/user-attachments/assets/dd14e2e9-4be5-4461-8d7b-dac95ebd1198)
+
+但是发现， we lose the formating,但实际上就是挨个选择渐近色，第三个也是同样的做法
+
+
+
+
+
+
+
