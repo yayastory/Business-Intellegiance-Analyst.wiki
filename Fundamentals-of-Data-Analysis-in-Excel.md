@@ -934,9 +934,59 @@ we are stacking the 3 components of the cash flow statement. Operations, investi
 
 但是发现， we lose the formating,但实际上就是挨个选择渐近色，第三个也是同样的做法
 
+![image](https://github.com/user-attachments/assets/96c99d9e-5528-431a-ad81-df5035f49220)
 
+（3）然后自己手动加label并手动对齐
 
+![image](https://github.com/user-attachments/assets/7d8c3f01-55db-4594-8372-11a59cb34cba)
 
+### Setting up Data Table for Bullet Chart
 
+（1）This 3 thresholds that we want to appear in our bullet charts.
 
+![image](https://github.com/user-attachments/assets/ea9fa599-5d31-4c4f-92cb-11a1714b97b1)
 
+(2)第3列就是根据左边第1列来的
+
+![image](https://github.com/user-attachments/assets/ce28b343-2105-480f-b385-881621cfb41a)
+
+（3）要确保这些所有的数字的总的是100%
+
+![image](https://github.com/user-attachments/assets/8c5eaed2-e6ee-490e-828b-9992d27ae250)
+
+（4）这个数字是可变的
+
+![image](https://github.com/user-attachments/assets/7a6888cf-5c88-4f7d-9195-58530f16a26b)
+
+其实可以发现，如果变成65%，这里的空格就会变成15%
+
+![image](https://github.com/user-attachments/assets/2495203c-865e-4f7d-8c94-8271bd1fff5a)
+
+但是有一个问题，那就是如果数字超过80%，就会变成negative，我们不需要，因此需要进行处理，变成0，如果是负数的话
+
+因此就用MAX function公式进行处理
+
+![image](https://github.com/user-attachments/assets/7c9bac58-8b25-481a-a905-0952dee5601d)
+
+继续新增两列：
+
+![image](https://github.com/user-attachments/assets/80b52dc0-ccf6-49be-a8e7-0bb6bf63f0fa)
+
+![image](https://github.com/user-attachments/assets/7492e6d4-dcfc-442f-b226-61baf2e60f68)
+
+![image](https://github.com/user-attachments/assets/c0063095-3e49-4b0b-b710-5e7f9cb2b7a7)
+
+![image](https://github.com/user-attachments/assets/3c6d2078-92fd-42a1-a674-fe6b9508732f)
+（哈哈，感觉不是特别搞得懂这里的逻辑，回头再思考思考）
+
+### Excel vs Dashboard Tools
+
+power BI
+
+### Chapter Review - Visualize Data in Excel
+
+![image](https://github.com/user-attachments/assets/28d019f5-4ede-43a4-b3da-60898141f654)
+
+## Course Summary
+
+In this modle, including analyzing, transforming, and visualizing data. I am confident working with data that comes in different forms and structures, and be familiar with some different methods and techniques available in Excel to analyze my data, produce insights, and support better decision making. I understand the fundamental parts that make up data analysis in general.
