@@ -990,3 +990,9 @@ power BI
 ## Course Summary
 
 In this modle, including analyzing, transforming, and visualizing data. I am confident working with data that comes in different forms and structures, and be familiar with some different methods and techniques available in Excel to analyze my data, produce insights, and support better decision making. I understand the fundamental parts that make up data analysis in general.
+
+
+add:
+
+### Excel Visuals Continued
+
