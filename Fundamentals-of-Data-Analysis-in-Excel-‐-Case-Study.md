@@ -1,5 +1,5 @@
 # Lookingup data
-## Lookingup data task1:Use VLOOKUP() to populate the [City] column of the Static - Source Table
+Lookingup data task1:Use VLOOKUP() to populate the [City] column of the Static - Source Table
 1.首先给要检索的地方进行命名 LookupData
 
 ![image](https://github.com/user-attachments/assets/1e16835b-7361-4a58-b7fb-9fa0f68ad60f)
@@ -15,7 +15,7 @@
 
 ![image](https://github.com/user-attachments/assets/476ad014-5038-44ff-a1d6-531dc78ed64b)
 
-### Lookingup data task 2：'Use INDEX() with MATCH() to populate the [ShipmentType] column of the Static - Source Table
+Lookingup data task 2：'Use INDEX() with MATCH() to populate the [ShipmentType] column of the Static - Source Table
 ### =INDEX(要检索区域的名字，第几行，第几列）
 `=INDEX(LookupData,1,3)`
 
