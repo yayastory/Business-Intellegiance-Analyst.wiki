@@ -44,6 +44,7 @@ Lookingup data task 2：'Use INDEX() with MATCH() to populate the [ShipmentType]
 
 ![image](https://github.com/user-attachments/assets/ec54cc7c-07a9-4ab5-bcb7-5def64395f7c)
 
+Lookup data task 3：'Use VLOOKUP() with HLOOKUP() to populate the third column of the Dynamic - Source Table
 
 
 
