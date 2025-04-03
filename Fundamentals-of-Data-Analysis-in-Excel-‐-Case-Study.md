@@ -44,8 +44,46 @@ Lookingup data task 2：'Use INDEX() with MATCH() to populate the [ShipmentType]
 
 ![image](https://github.com/user-attachments/assets/ec54cc7c-07a9-4ab5-bcb7-5def64395f7c)
 
-Lookup data task 3：'Use VLOOKUP() with HLOOKUP() to populate the third column of the Dynamic - Source Table
+## Lookup data task 3：'Use VLOOKUP() with HLOOKUP() to populate the third column of the Dynamic - Source Table
 
+1.命名索引部分
 
+`=LookupIndex`
+
+![image](https://github.com/user-attachments/assets/c450833a-b473-441c-847a-6f882c81f0cb)
+
+2.命名整个table
+`=LookupTable`
+
+![image](https://github.com/user-attachments/assets/7d739e0e-2f45-4595-96f0-11d120e1d947)
+
+### =HLOOKUP（找寻的目标cell，找寻区域，回溯的行数字,FALSE）
+
+做的是horizontal lookup
+
+![image](https://github.com/user-attachments/assets/48f64c0f-ba75-42f2-96c1-6170b2e621f3)
+
+`=HLOOKUP($N3,LookupIndex,2,FALSE)`
+
+### `=VLOOKUP(M14,LookupTable,HLOOKUP($N3,LookupIndex,2,FALSE),FALSE)`
+
+![image](https://github.com/user-attachments/assets/1a042b69-1c5a-4205-8cda-389b06c305b2)
+
+可以看到，当我改变下拉列表的时候，能够看到表格内的数据也根据选择的内容进行更新。
+
+![image](https://github.com/user-attachments/assets/89e1fd64-1845-4c3c-8347-fbd831128c12)
+
+### 'Use INDEX() with MATCH() to populate the fourth column of the Dynamic - Source Table
+### INDEX和MATCH共同结合使用
+
+`=INDEX(LookupData,MATCH(C14,LookupCategories,0),MATCH($O3,LookupColumns,0))`
+
+![image](https://github.com/user-attachments/assets/052e7a3f-1a7b-4cd4-be66-343e26182444)
+
+用这个的优势在于：
+
+we can just update our exist index and match formula this time to make sure both the rows and the columns are dynamic and can respond to different values in our column header.
+
+# Conditional formulas
 
 
