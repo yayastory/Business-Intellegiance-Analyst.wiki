@@ -1,4 +1,7 @@
-# Lookingup data
+# Lookingup data   
+## The File link
+https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/1%20-%20Excel%20Challenge%20-%20Looking%20Up%20Data.xlsx
+
 Lookingup data task1:Use VLOOKUP() to populate the [City] column of the Static - Source Table
 1.首先给要检索的地方进行命名 LookupData
 
@@ -85,5 +88,7 @@ Lookingup data task 2：'Use INDEX() with MATCH() to populate the [ShipmentType]
 we can just update our exist index and match formula this time to make sure both the rows and the columns are dynamic and can respond to different values in our column header.
 
 # Conditional formulas
+## The file link:
+
 
 
