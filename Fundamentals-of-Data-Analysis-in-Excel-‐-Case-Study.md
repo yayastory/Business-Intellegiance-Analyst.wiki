@@ -90,5 +90,31 @@ we can just update our exist index and match formula this time to make sure both
 # Conditional formulas
 ## The file link:
 
+Task 1:首先给出通过的成绩，根据实际成绩得出是否通过考试
+### IF的实例用法
+`=IF(I14>=PassingGrade,"Passed","Did Not Pass")`
+![image](https://github.com/user-attachments/assets/dbf4aa57-9f6e-4e3f-b09b-671a67078bb6)
+
+### IF(OR）的用法
+只需要满足其中一个条件就可以
+`=IF(OR(J14="Passed",H14="Yes"),"Accept","No")`
+
+![image](https://github.com/user-attachments/assets/c0a56663-bb61-4a71-aaf7-b655f67a273b)
+
+Task 3： 根据选项得出不一样的价格
+### SWITCH的用法
+`=SWITCH(E14,"Economics",4000,"Finance",3000,"Banking",2500)`
+
+![image](https://github.com/user-attachments/assets/702fe40d-099c-4478-8c21-3df0634e16a5)
+
+### 在IF函数中使用SWITCH
+
+`=IF(K14="Accept",SWITCH(D14,"Regular",F14*G14,"Scholarship",0,"Semi Scholarship",F14*G14*0.5,"Finance Support",F14*G14*0.9),0)`
+
+![image](https://github.com/user-attachments/assets/36603265-a6dd-44e0-94eb-8c2d770ab598)
+
+
+
+
 
 
