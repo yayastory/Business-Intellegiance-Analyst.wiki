@@ -114,9 +114,10 @@ Task 3： 根据选项得出不一样的价格
 
 ![image](https://github.com/user-attachments/assets/36603265-a6dd-44e0-94eb-8c2d770ab598)
 
-### 对表格里的特殊text改变font改变格式
-### File link:
+## File link:
 https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/2%20-%20Excel%20Challenge%20-%20Conditional%20Formulas.xlsx
+### 对表格里的特殊text改变font改变格式
+
 
 ![image](https://github.com/user-attachments/assets/eabe8e75-7dba-4f43-bd30-5b41155b8174)
 
@@ -143,6 +144,53 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/2%20-%20Ex
 ![image](https://github.com/user-attachments/assets/e88e9022-9efa-42a4-818a-9d7b97feef0e)
 
 ![image](https://github.com/user-attachments/assets/fa692306-fc41-4e96-b10c-17deae88b326)
+
+
+## File link:
+
+### single SUMPRODUCT公式
+其实就是选中两个字段，然后自动相乘，但是课程中的亮点就是将一整列的数字命名，然后再用公式相乘
+`=SUMPRODUCT(TotalSpend,CashBackPct)`
+
+![image](https://github.com/user-attachments/assets/ea3d822a-9dde-41dc-beb6-a3913fb738cb)
+
+![image](https://github.com/user-attachments/assets/a8b9016b-b14a-4ac5-a325-729cdc4e2e5b)
+
+![image](https://github.com/user-attachments/assets/f47466ce-518f-4340-9061-62dbd43b3c21)
+
+### a conditional SUMPRODUCT公式
+只根据选择的类型在一整列中进行计算
+
+首先还是需要命名
+
+![image](https://github.com/user-attachments/assets/a4a9379e-86ac-4974-b201-0e66639228ad)
+
+`=SUMPRODUCT(CashBackPct,TotalSpend,--(M16=CardTypes))`
+
+![image](https://github.com/user-attachments/assets/fc6cf62e-ff82-4ff3-ad11-4b15a22cc041)
+
+![image](https://github.com/user-attachments/assets/65450c20-51b0-41d1-a4db-d1e61402b388)
+
+**注意：如果SUMPRODUCT里面用了*乘法，相当于这一列里每个都要乘该数字，--在SUMPRODUCT中代表test判断。**
+
+但是还是要对对应的cell进行命名
+
+![image](https://github.com/user-attachments/assets/ce32f417-3df1-4a25-b32f-fec4ffccc0e1)
+
+![image](https://github.com/user-attachments/assets/7420df75-7e93-4324-a5a0-4ed7d553e5cb)
+
+### 判断不是空白的 --NOT(ISBLANK())
+
+`=SUMPRODUCT(TotalSpend*SignUpBonus,--(SignUpDate<=CutOffDate),--NOT(ISBLANK(SignUpDate)))`
+
+![image](https://github.com/user-attachments/assets/f8e0c496-a6e5-452a-a47d-fce424e97f57)
+
+![image](https://github.com/user-attachments/assets/d92c453b-fbea-49e5-aa4c-9ce8aeb77aa7)
+
+
+
+
+
 
 
 
