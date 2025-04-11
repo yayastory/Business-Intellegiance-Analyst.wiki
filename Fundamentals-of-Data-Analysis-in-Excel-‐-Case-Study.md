@@ -89,6 +89,7 @@ we can just update our exist index and match formula this time to make sure both
 
 # Conditional formulas
 ## The file link:
+https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/2%20-%20Excel%20Challenge%20-%20Conditional%20Formulas.xlsx
 
 Task 1:首先给出通过的成绩，根据实际成绩得出是否通过考试
 ### IF的实例用法
@@ -112,6 +113,44 @@ Task 3： 根据选项得出不一样的价格
 `=IF(K14="Accept",SWITCH(D14,"Regular",F14*G14,"Scholarship",0,"Semi Scholarship",F14*G14*0.5,"Finance Support",F14*G14*0.9),0)`
 
 ![image](https://github.com/user-attachments/assets/36603265-a6dd-44e0-94eb-8c2d770ab598)
+
+### 对表格里的特殊text改变font改变格式
+
+![image](https://github.com/user-attachments/assets/eabe8e75-7dba-4f43-bd30-5b41155b8174)
+
+![image](https://github.com/user-attachments/assets/7bf4ebb5-3e68-42dc-87fb-5dd6b20173c1)
+
+### 根据表格内的数字大小改变颜色
+
+![image](https://github.com/user-attachments/assets/8c4e986a-7b43-49b6-b703-be6194e851b0)
+
+![image](https://github.com/user-attachments/assets/c01fb19b-a338-40a5-a2f3-f62f2978c2e5)
+
+### 将表格一整行都加灰色背景，如果某一列的字段包含某个特殊text
+注意：需要选中整个区域，不包含表头
+
+![image](https://github.com/user-attachments/assets/6438a979-7d9f-4cb3-84bd-d28086990fd6)
+
+注意要从这里点进去，然后选中
+![image](https://github.com/user-attachments/assets/162f6c21-efb5-4a41-aee9-4ea972aecd76)
+
+![image](https://github.com/user-attachments/assets/234f70ae-cc45-4092-9790-8d5e3ea3dad4)
+
+注意：$E13代表标注一整行
+
+![image](https://github.com/user-attachments/assets/e88e9022-9efa-42a4-818a-9d7b97feef0e)
+
+![image](https://github.com/user-attachments/assets/fa692306-fc41-4e96-b10c-17deae88b326)
+
+
+
+
+
+
+
+
+
+
 
 
 
