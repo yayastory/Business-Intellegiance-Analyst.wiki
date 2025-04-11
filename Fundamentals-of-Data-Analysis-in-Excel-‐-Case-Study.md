@@ -115,6 +115,8 @@ Task 3： 根据选项得出不一样的价格
 ![image](https://github.com/user-attachments/assets/36603265-a6dd-44e0-94eb-8c2d770ab598)
 
 ### 对表格里的特殊text改变font改变格式
+### File link:
+https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/2%20-%20Excel%20Challenge%20-%20Conditional%20Formulas.xlsx
 
 ![image](https://github.com/user-attachments/assets/eabe8e75-7dba-4f43-bd30-5b41155b8174)
 
