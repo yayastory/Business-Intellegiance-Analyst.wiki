@@ -148,6 +148,8 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/2%20-%20Ex
 
 ## File link:
 
+https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/4%20-%20Excel%20Challenge%20-%20SumProduct.xlsx
+
 ### single SUMPRODUCT公式
 其实就是选中两个字段，然后自动相乘，但是课程中的亮点就是将一整列的数字命名，然后再用公式相乘
 `=SUMPRODUCT(TotalSpend,CashBackPct)`
