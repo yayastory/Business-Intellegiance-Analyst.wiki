@@ -232,6 +232,8 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/5%20-%20Ex
 
 ## File link
 
+https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/6%20-%20Excel%20Challenge%20-%20Dynamic%20Arrays.xlsx
+
 自动填充 ### 动态列*某个具体的数
 
 首先，可以发现让填的地方是这样标记出来的，其他的是自动填充（但是因为不知什么原因我的不能自动填充，所以只能在列上增加锚）
@@ -275,9 +277,98 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/5%20-%20Ex
 
 ![image](https://github.com/user-attachments/assets/aa2cbc3e-2a3b-44fa-8faf-d84ccd847667)
 
+## File Link
 
+### 实线和虚线在同一个图
 
+分别选中数据后再insert
 
+![image](https://github.com/user-attachments/assets/f7af340f-4d25-42ad-96ec-09c5849758f6)
+
+增加另外一条线
+
+![image](https://github.com/user-attachments/assets/65bfa3ef-a137-4fe0-8928-e4787f350e5e)
+
+增加移动平均线
+
+![image](https://github.com/user-attachments/assets/27573437-85e1-468f-aef0-5beac585aff8)
+
+下一步进行formating the chart
+（1）标题
+（2）legend
+
+![image](https://github.com/user-attachments/assets/5390fb03-abde-45d4-8441-c59cee2470a9)
+
+（3）将legend的名字更改一下
+
+![image](https://github.com/user-attachments/assets/2bc4c5bd-fdb8-4423-a7d2-6600de93f14b)
+
+（4）把线变成浅灰色
+
+![image](https://github.com/user-attachments/assets/7b6bdab7-bc7e-461d-9def-e83f5b07a039)
+
+![image](https://github.com/user-attachments/assets/1e98f1bb-2b8c-4193-b000-6bb73877eaf7)
+
+### 散点图
+
+注意：这里把表头也包含进去了
+
+![image](https://github.com/user-attachments/assets/7fde763b-6b45-49d1-9cd8-b377bf72746a)
+
+增加trend line
+
+![image](https://github.com/user-attachments/assets/2f6a5b59-9ff6-4a37-aba0-0daf1f25b706)
+
+增加纵坐标表头和改变标题
+
+![image](https://github.com/user-attachments/assets/785d6eb8-e1df-4fb1-9079-d9c807930582)
+
+### 用IF（LEFT）公式来判断并返回值
+
+(1)判断是周末还是工作日
+`=IF(LEFT(C17,1)="S","WEEKEND","WEEK")`
+
+![image](https://github.com/user-attachments/assets/7e025c66-da77-4bd5-ac88-a791859e5ab0)
+
+### NA 公式
+
+（2）根据上一步的判断进行下一步，并且注意**锁定第17行**以及如果遇到不满足条件的值，需要**返回为N/A**
+
+`=IF($P17="WEEK",D17,NA())`
+
+横向锁定就在字母前anchor
+
+![image](https://github.com/user-attachments/assets/a2ff2469-ef29-4b5d-b59f-7ffa9bc8eb2e)
+
+![image](https://github.com/user-attachments/assets/2846e9f8-5fe8-4ad6-97fc-adc21a07dfd1)
+
+后面的也同样：
+
+`=IF($P17="WEEKEND",D17,NA())`
+
+![image](https://github.com/user-attachments/assets/d8a41896-4dc8-4c5d-8408-be8841aef075)
+
+### 2组数据散点图
+
+（1）新建空白散点图并删除默认的series-选择数据
+
+![image](https://github.com/user-attachments/assets/250e343b-1b1d-4479-8d19-c88ffb3665be)
+
+（2）分别选择数据
+
+![image](https://github.com/user-attachments/assets/742d56fd-d2d3-4195-a58b-d8419e12d247)
+
+![image](https://github.com/user-attachments/assets/6c0568b7-efb8-4f22-80f3-c2821ddec56f)
+
+（3）增加图表元素
+
+![image](https://github.com/user-attachments/assets/5c26c361-50d3-44c0-94fc-b4c868f5a9d3)
+
+（4）改变点的颜色
+
+![image](https://github.com/user-attachments/assets/7a4d57ea-b50c-4197-b364-5fa3e2d39e91)
+
+![image](https://github.com/user-attachments/assets/76a144ef-0fe0-4f18-916d-f6b2925190d5)
 
 
 
