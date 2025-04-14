@@ -85,7 +85,7 @@ Lookingup data task 2：'Use INDEX() with MATCH() to populate the [ShipmentType]
 
 用这个的优势在于：
 
-we can just update our exist index and match formula this time to make sure both the rows and the columns are dynamic and can respond to different values in our column header.
+we can just update our exist index and match formula this time to make sure both the rows and the columns are dynamic and can respond to different values in our column header.简单说就是表头改变的时候，底下的内容也随之改变。
 
 # Conditional formulas
 ## The file link:
@@ -189,13 +189,42 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/4%20-%20Ex
 
 ![image](https://github.com/user-attachments/assets/d92c453b-fbea-49e5-aa4c-9ce8aeb77aa7)
 
+### @作为引用
 
+注意：我前面加了@和不加@的区别
 
+![image](https://github.com/user-attachments/assets/77ac1f8e-3264-4700-84dd-a9cd897ff027)
 
+`=[@DaysMissed]+[@DaysVacation]`
 
+后面是计算假期pay
 
+`=[@DaysVacation]*([@Salary]*0.05)`
 
+### 在表格最下方增加total roll
 
+![image](https://github.com/user-attachments/assets/1b2119eb-b1ef-4405-82e1-1befccd580d5)
+
+### ROWS 公式 计算有多少行公式
+
+`=ROWS(SourceTable[#Data])`
+这个#号代表special identifier
+
+![image](https://github.com/user-attachments/assets/f6869b2c-d2ec-4bfc-bba0-7a5cbde74e85)
+
+### COLUMNS公式 计算带表头的列有多少
+
+### =COLUMNS(SourceTable[#Headers])
+
+![image](https://github.com/user-attachments/assets/6d3ab975-8f4b-413e-a811-f972febf4790)
+
+### COUNTIF公式来计算高于某个条件，返回个数
+
+`=COUNTIF(SourceTable[Non Work Days],">10")`
+
+![image](https://github.com/user-attachments/assets/737d00c9-9555-42c6-a9fa-101bba68678d)
+
+![image](https://github.com/user-attachments/assets/794f2e76-55a4-4632-b23b-e5d85e027da2)
 
 
 
