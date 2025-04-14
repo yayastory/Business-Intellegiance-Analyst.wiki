@@ -278,6 +278,7 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/6%20-%20Ex
 ![image](https://github.com/user-attachments/assets/aa2cbc3e-2a3b-44fa-8faf-d84ccd847667)
 
 ## File Link
+https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/7%20-%20Excel%20Challenge%20-%20Visualizing%20Data.xlsx
 
 ### 实线和虚线在同一个图
 
