@@ -230,11 +230,50 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/5%20-%20Ex
 
 ![image](https://github.com/user-attachments/assets/794f2e76-55a4-4632-b23b-e5d85e027da2)
 
+## File link
 
+自动填充 ### 动态列*某个具体的数
 
+首先，可以发现让填的地方是这样标记出来的，其他的是自动填充（但是因为不知什么原因我的不能自动填充，所以只能在列上增加锚）
 
+![image](https://github.com/user-attachments/assets/d80965ee-424e-44ae-beae-241b6c40f5ce)
 
+`=$D5:$D4*Growth_Rate`
 
+![image](https://github.com/user-attachments/assets/fd2577bc-f0ca-4ff9-a703-d99a25a2c910)
+
+### Filter 公式来筛选满足条件然后返回对应的值
+
+正常来说，根据这个公式可以自己pop up相应的满足条件的数列
+
+![image](https://github.com/user-attachments/assets/475fec74-c4d6-4855-a0c4-20204b32f7f1)
+
+`=FILTER(B15:D24,D15:D24<4000)`
+
+![image](https://github.com/user-attachments/assets/b96a0b65-a2d6-4170-a7a4-a68680cff171)
+
+### SEQUENCE公式
+=SEQUENCE(想要定义的行数，想要多少列，起始值，增加值）
+
+增加值指的是在前一个值的基础上。
+
+`=SEQUENCE(1,4,Growth_Rate,Growth_Rate)`
+
+![image](https://github.com/user-attachments/assets/ed357bdb-885d-474d-839c-5a983c9fe081)
+
+可以看到自动填充
+
+![image](https://github.com/user-attachments/assets/5f6ab0f4-c48e-4c17-88e9-6df55697cf54)
+
+接下来公式：一列数字分别同另一行的数字相乘，有几列就乘几行
+
+`=L16:L25*M15#`
+
+![image](https://github.com/user-attachments/assets/b189a31c-d125-4e64-8408-86908d5becd7)
+
+可以看到只用填1和2两个空格，就可以自动填充相应的数字
+
+![image](https://github.com/user-attachments/assets/aa2cbc3e-2a3b-44fa-8faf-d84ccd847667)
 
 
 
