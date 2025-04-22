@@ -75,5 +75,32 @@ FROM statement tells us which table we want to get that data.
 
 ![image](https://github.com/user-attachments/assets/121e5eb9-2172-4bb7-a9fe-048f486c25b4)
 
+### HAVING 可以进行条件筛选
 
+从选中的表格中，根据特定的条件，进行分类以及筛选。可以发现条件不能用后面命名的，要用一开始的column aliases 在条件中。
 
+the Aliases are only created after the HAVING statement.
+![image](https://github.com/user-attachments/assets/d7557099-0cb0-4643-9ed0-280b06b1ee06)
+
+`SELECT`
+`SalesOrderNumber AS InvoiceNumber,`
+`OrderDate,`
+`SUM(SalesAmount) AS InvoiceSubTotal,`
+`SUM(TaxAmt) AS TaxAmount,`
+`SUM(OrderQuantity) AS TotalQuantity`
+
+`FROM FactInternetSales`
+`WHERE SalesTerritoryKey = 6`
+`--WHERE SalesOrderNumber = 'SO51182'`
+
+`GROUP BY SalesOrderNumber,OrderDate`
+`Having SUM(SalesAmount) > 1000`
+
+![image](https://github.com/user-attachments/assets/3470d6ed-589c-45f3-b9c6-9f2ac9cfa247)
+
+The ORDER BY clause that we'll be looking at is used to change the order of the output rows of our query. It is sorting the finished product, and there fore the ORDER BY clause happens after the SELECT clause. Order of operations are one of the most important concepts.
+In summary, the order in which we write up code is not the same as the order in which it is executed. The SELECT statement is executed much later, which is why we can't use those column aliases in the HAVING statement and above.
+我们要看的 ORDER BY 子句用于改变查询输出行的顺序。它是对成品进行排序，因此 ORDER BY 子句发生在 SELECT 子句之后。操作顺序是最重要的概念之一。
+总之，我们编写代码的顺序与代码执行的顺序并不相同。SELECT 语句的执行时间要晚得多，这就是为什么我们不能在 HAVING 语句及以上的语句中使用列别名的原因。
+
+### ORDER BY to Sort Query Rows
