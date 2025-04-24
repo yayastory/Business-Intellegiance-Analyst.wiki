@@ -104,3 +104,31 @@ In summary, the order in which we write up code is not the same as the order in 
 总之，我们编写代码的顺序与代码执行的顺序并不相同。SELECT 语句的执行时间要晚得多，这就是为什么我们不能在 HAVING 语句及以上的语句中使用列别名的原因。
 
 ### ORDER BY to Sort Query Rows
+
+`ORDER BY InvoiceSubTotal ASC`
+
+但是注意前面要加上InvoiceTotal
+
+`SELECT`
+`SalesOrderNumber AS InvoiceNumber,`
+`OrderDate,`
+`SUM(SalesAmount) AS InvoiceSubTotal,`
+`SUM(TaxAmt) AS TaxAmount,`
+`SUM(OrderQuantity) AS TotalQuantity,`
+`SUM(SalesAmount) + SUM(TaxAmt) AS InvoiceTotal`
+
+`FROM FactInternetSales`
+`WHERE SalesTerritoryKey = 6`
+`--WHERE SalesOrderNumber = 'SO51182'`
+
+`GROUP BY SalesOrderNumber,OrderDate`
+`Having SUM(SalesAmount) > 1000`
+
+`ORDER BY InvoiceSubTotal ASC`
+
+![image](https://github.com/user-attachments/assets/bdaecc43-08be-4b7f-83dc-e9d8bdb5ccb2)
+
+### Filtering Rows TOP N
+
+这里要注意如果要用这个公式，后面不能用升序ASN 而是要用DESC
+
