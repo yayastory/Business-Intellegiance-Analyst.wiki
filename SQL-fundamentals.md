@@ -179,3 +179,36 @@ In summary, the order in which we write up code is not the same as the order in 
 
 `OFFSET 0 ROWS FETCH NEXT 10 ROWS ONLY`
 
+### 用Rows DISTINCT来筛选
+
+`SELECT DINSTINCTCustomerKey`
+
+`From FactInternetSales`
+
+`ORDER BY CustomerKey`
+
+![image](https://github.com/user-attachments/assets/5d29c064-d85c-407c-bfc4-e2bf0801c3c2)
+
+### 使用distinct的时候必须要将特征保持一致
+
+![image](https://github.com/user-attachments/assets/db6b8ad9-5a54-4506-80e1-1e31b81ec8d7)
+
+### 如果不用distinct，就可以用其他没有list的进行排序
+
+![image](https://github.com/user-attachments/assets/d93aaa13-87ad-4fbc-a49f-9be9712d7c8e)
+
+练习：
+
+![image](https://github.com/user-attachments/assets/667ce8b2-16aa-489e-9737-ab0b830363f1)
+
+题目2：
+![image](https://github.com/user-attachments/assets/6971e2e5-c32c-44f4-904e-049dbdb4a791)
+
+![image](https://github.com/user-attachments/assets/9bba40ef-ab11-4b86-b09a-2f0db0232f71)
+
+题目3：
+
+![image](https://github.com/user-attachments/assets/e78220ba-88dd-4b51-a813-e4085282012f)
+
+![image](https://github.com/user-attachments/assets/8fd478f5-4e0c-4b04-8a46-a56f774d8b5d)
+
