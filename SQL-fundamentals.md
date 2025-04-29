@@ -132,3 +132,50 @@ In summary, the order in which we write up code is not the same as the order in 
 
 这里要注意如果要用这个公式，后面不能用升序ASN 而是要用DESC
 
+### Filtering Rows TOP N percent
+
+这里要注意如果要用这个公式，后面不能用升序ASN 而是要用DESC
+
+`SELECT TOP(10) PERCENT`
+`SalesOrderNumber AS InvoiceNumber,`
+`OrderDate,`
+`SUM(SalesAmount) AS InvoiceSubTotal,`
+`SUM(TaxAmt) AS TaxAmount,`
+`SUM(OrderQuantity) AS TotalQuantity,`
+`SUM(SalesAmount) + SUM(TaxAmt) AS InvoiceTotal`
+
+`FROM FactInternetSales`
+`WHERE SalesTerritoryKey = 6`
+`--WHERE SalesOrderNumber = 'SO51182'`
+
+`GROUP BY SalesOrderNumber,OrderDate`
+`Having SUM(SalesAmount) > 1000`
+
+`ORDER BY InvoiceSubTotal DESC`
+
+![image](https://github.com/user-attachments/assets/e5b3b2b6-903b-4bf1-ac7e-b82d851c0997)
+
+### 粘贴在note pad中并更改语言
+
+### 用offset 和FETCH来筛选
+
+![image](https://github.com/user-attachments/assets/9ffb5842-ff53-432e-b4cb-4732a7d8b821)
+`SELECT `
+`SalesOrderNumber AS InvoiceNumber,`
+`OrderDate,`
+`SUM(SalesAmount) AS InvoiceSubTotal,`
+`SUM(TaxAmt) AS TaxAmount,`
+`SUM(OrderQuantity) AS TotalQuantity,`
+`SUM(SalesAmount) + SUM(TaxAmt) AS InvoiceTotal`
+
+`FROM FactInternetSales`
+`WHERE SalesTerritoryKey = 6`
+
+
+`GROUP BY SalesOrderNumber,OrderDate`
+`Having SUM(SalesAmount) > 1000`
+
+`ORDER BY InvoiceSubTotal DESC`
+
+`OFFSET 0 ROWS FETCH NEXT 10 ROWS ONLY`
+
