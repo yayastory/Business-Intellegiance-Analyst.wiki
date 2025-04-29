@@ -216,3 +216,41 @@ In summary, the order in which we write up code is not the same as the order in 
 
 ![image](https://github.com/user-attachments/assets/4264e15c-c9ba-4dc4-a4a4-9ba187b98033)
 
+### Counting Rows with COUNT() Aggregation
+ 
+注意，aggrefated 型的公式 can't match with non aggregated attributes.
+
+![image](https://github.com/user-attachments/assets/0ffc2b82-cc28-4eef-babb-2b4033efd1f1)
+
+### 忽略NULL Value的值
+
+SELECT * FROM DimCustomer
+
+SELECT COUNT(*) AS TotalCustomers FROM DimCustomer
+
+SELECT COUNT(MiddleName) AS MiddleNameCount FROM DimCustomer --- 这一句会直接忽略NULL 的部分
+
+![image](https://github.com/user-attachments/assets/c39c1fef-f6cb-4b17-a335-5dc101745f39)
+
+### 数据类型
+
+Numeric,Date&Time, String, Other
+
+![image](https://github.com/user-attachments/assets/885f7263-8d2e-46cd-869d-dfb5cb9c92e2)
+
+在下图中，可以看到所需要的储存空间大小：
+
+![image](https://github.com/user-attachments/assets/329821f4-66b9-4b56-abed-036b9bcf2382)
+
+![image](https://github.com/user-attachments/assets/7741d8bd-12de-47f5-b08d-be15f00721fe)
+
+### 用ROUND做四舍五入，用FLOOR 抹除为0
+
+`ROUND(SUM(SaleAmount),1) AS InvoiceSubtotalRounded`
+
+`FLOOR(SUM(TaxAmt)) AS TaxAmountFloor,`
+
+建议：复制出另一列，这样可以方便对照检查。
+
+![image](https://github.com/user-attachments/assets/1b45c2ab-308c-4458-bac5-882d0d7c3ebb)
+
