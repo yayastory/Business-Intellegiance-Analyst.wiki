@@ -212,3 +212,7 @@ In summary, the order in which we write up code is not the same as the order in 
 
 ![image](https://github.com/user-attachments/assets/8fd478f5-4e0c-4b04-8a46-a56f774d8b5d)
 
+## Manipulating Values with Functions
+
+![image](https://github.com/user-attachments/assets/4264e15c-c9ba-4dc4-a4a4-9ba187b98033)
+
