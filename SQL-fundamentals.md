@@ -254,3 +254,34 @@ Numeric,Date&Time, String, Other
 
 ![image](https://github.com/user-attachments/assets/1b45c2ab-308c-4458-bac5-882d0d7c3ebb)
 
+### Boolean Data Type
+
+![image](https://github.com/user-attachments/assets/965b46e5-56a8-4ec5-96d4-affa85b6e7ab)
+
+## Date and Time Data Types
+
+![image](https://github.com/user-attachments/assets/e716a13c-f1d7-4df9-a444-045eb250217c)
+
+### Datepart Values
+
+![image](https://github.com/user-attachments/assets/f81e2bf8-6134-4cb2-a078-9bc55c274426)
+
+### Date and Time Functions
+
+![image](https://github.com/user-attachments/assets/570703bd-d311-47f0-a34c-f3d630fce50d)
+
+### 用GETDATE()来获取当前日期
+
+![image](https://github.com/user-attachments/assets/79cd3b22-8d19-4fa5-8f5a-6ef58a76a495)
+
+增加两条语句后可以看到直接摘出了日期
+
+![image](https://github.com/user-attachments/assets/84909bbd-0d5f-45aa-a4f8-6672d2d322e8)
+
+### 用DATEDIFF(day,xxx,xxx)来获得天数差或小时差
+
+![image](https://github.com/user-attachments/assets/bb1bd09e-7318-40f5-bccb-d745c4daefc4)
+
+![image](https://github.com/user-attachments/assets/e917040f-311f-497d-adb4-0baa06e81df2)
+
+用DATEADD
