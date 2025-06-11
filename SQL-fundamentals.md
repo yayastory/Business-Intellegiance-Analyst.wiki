@@ -284,4 +284,49 @@ Numeric,Date&Time, String, Other
 
 ![image](https://github.com/user-attachments/assets/e917040f-311f-497d-adb4-0baa06e81df2)
 
-用DATEADD
+### 用DATEADD来增加天数
+
+![image](https://github.com/user-attachments/assets/3875957e-d8c4-4daa-99f1-6c3a68abd5ce)
+
+SELECT
+
+GETDATE() AS DateTimeStamp,
+DueDate,
+ShipDate,
+DATEDIFF(day,ShipDate,DueDate) AS DayBetweenShipDateAndDueDate,
+DATEDIFF(hour,ShipDate,DueDate) AS HoursBetweenShipDateAndDueDate,
+DATEADD(day,10,DueDate) AS DueDatePlusTenDays
+
+FROM FactInternetSales
+
+**这个公式的好处就是可以计算天数**for the end of a 30 day credit term, or try to calculate AR aging on a weekly basis, and you can also use negative numbers in this date add function. so when we run that, we can get the date before the due date.
+
+### 用month()公式来获得月份
+
+![image](https://github.com/user-attachments/assets/11ca5ca4-708b-43f3-8494-e6f0118caec2)
+
+`SELECT`
+
+`MONTH('20201011') AS MonthNumberical`
+
+### 设置英国或美国日期返回不一样的值
+
+默认是美国的：
+
+![image](https://github.com/user-attachments/assets/2041b111-b3a4-4a06-8b23-df8bb2c55895)
+
+`SELECT`
+
+`DATENAME(month,'02/12/2020') as MonthName`
+
+设置英国：
+
+![image](https://github.com/user-attachments/assets/dfc1e60e-618c-4a6a-b57d-ccf39d15b1ff)
+
+`SET LANGUAGE British`
+`SELECT`
+
+`DATENAME(month,'02/12/2020') as MonthName`
+
+这样做的好处是可以降低不必要的风险。
+
