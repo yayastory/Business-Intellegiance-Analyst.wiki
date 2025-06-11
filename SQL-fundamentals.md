@@ -352,15 +352,83 @@ AS： means accent sensitive. 比如e上法语和英语上有区别，sensitive�
 
 ### 把两个区域的值结合起来用CONTACT String Function
 
-SELECT 
-EnglishProductName as ProductName,
-EnglishDescription as ProductDescription,
-CONTACT(EnglishProductName,'-',EnglishDescription) as ProductNameAndDescription
+`SELECT `
+`EnglishProductName as ProductName,`
+`EnglishDescription as ProductDescription,`
+`CONTACT(EnglishProductName,'-',EnglishDescription) as ProductNameAndDescription`
 
-FROM DimProduct
+`FROM DimProduct`
 
 ![image](https://github.com/user-attachments/assets/cd32a93d-2991-47ed-a908-daf03b759efa)
 
+![image](https://github.com/user-attachments/assets/f34528a7-8dcd-48ba-affe-2c05386ea3bc)
+
+
+`SELECT `
+`EnglishProductName as ProductName,`
+`EnglishDescription as ProductDescription,`
+`CONTACT(EnglishProductName,'-',EnglishDescription) as ProductNameAndDescription`
+
+`FROM DimProduct`
+`WHERE ProductKey = 555`
+
+![image](https://github.com/user-attachments/assets/9c64104b-6245-4f7f-a597-aaa61aa0bd6a)
+
+### LEN UPPER LOWER REPLACE String functions
+用len（）公式来确定长度，UPPER 和LOWER公式，REPLACCE公式
+![image](https://github.com/user-attachments/assets/b6a6447f-0b8a-4f7d-a3f3-4955ddf1c708)
+
+`SELECT `
+`EnglishProductName as ProductName,`
+`EnglishDescription as ProductDescription,`
+`CONCAT(EnglishProductName,'-',EnglishDescription) as ProductNameAndDescription,`
+`Len(EnglishDescription) as Descriptionlength,`
+`Upper(EnglishProductName) as UpperProductName,`
+`Lower(EnglishProductName) as LowerProductName`
+
+`From DimProduct`
+`WHERE ProductKey = 555`
+
+![image](https://github.com/user-attachments/assets/51366321-248c-401a-8d1c-1f849906a581)
+
+`REPLACE(EnglishProductName,'Front','Ultra Durable Front') as EnglishProductNameReplaced`
+
+![image](https://github.com/user-attachments/assets/0b269e94-fe23-4a76-80c1-acf8ef7b1ec1)
+
+`SELECT `
+`ProductKey,`
+`ProductAlternateKey,`
+`EnglishProductName as ProductName,`
+`EnglishDescription as ProductDescription,`
+`CONCAT(EnglishProductName,'-',EnglishDescription) as ProductNameAndDescription,`
+`Len(EnglishDescription) as Descriptionlength,`
+`Upper(EnglishProductName) as UpperProductName,`
+`Lower(EnglishProductName) as LowerProductName,`
+`REPLACE(EnglishProductName,'Front','Ultra Durable Front') as EnglishProductNameReplaced,`
+`LEFT(ProductAlternateKey,2) as ProductShort`
+
+`From DimProduct`
+`WHERE ProductKey = 555`
+
+下一个去掉前3个，然后再截取
+
+![image](https://github.com/user-attachments/assets/ff480efc-07e7-48d5-ac32-4c6d5888e975)
+
+`SELECT `
+`ProductKey,`
+`ProductAlternateKey,`
+`EnglishProductName as ProductName,`
+`EnglishDescription as ProductDescription,`
+`CONCAT(EnglishProductName,'-',EnglishDescription) as ProductNameAndDescription,`
+`Len(EnglishDescription) as Descriptionlength,`
+`Upper(EnglishProductName) as UpperProductName,`
+`Lower(EnglishProductName) as LowerProductName,`
+`REPLACE(EnglishProductName,'Front','Ultra Durable Front') as EnglishProductNameReplaced,`
+`LEFT(ProductAlternateKey,2) as ProductShort,`
+`RIGHT(ProductAlternateKey,len(ProductAlternateKey)-3) as ProductAlternateKey2`
+
+`From DimProduct`
+`WHERE ProductKey = 555`
 
 
 
