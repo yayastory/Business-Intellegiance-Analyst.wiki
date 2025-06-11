@@ -330,3 +330,37 @@ FROM FactInternetSales
 
 这样做的好处是可以降低不必要的风险。
 
+### Server Property Collation
+
+`SELECT CONVERT(varchar(256),SERVERPROPERTY('collation'))`
+
+![image](https://github.com/user-attachments/assets/43e130f7-2b1a-4ba4-9f73-d27453444cd5)
+
+CP1 : our database supports English and German characters;
+CI: data is case insensitive. 也就是说大小写写的时候没有多少影响，返回的值都是一样的。
+AS： means accent sensitive. 比如e上法语和英语上有区别，sensitive的话就需要非常准确。
+
+### Text or String Data Types
+
+![image](https://github.com/user-attachments/assets/2b11f1c6-cc4e-4213-8958-0eb4a2e13202)
+
+![image](https://github.com/user-attachments/assets/e9e2ce8a-195d-473a-93ba-ef6f20c41c87)
+
+### String Functions
+
+![image](https://github.com/user-attachments/assets/4258b932-034e-4478-af64-c20d82c9f343)
+
+### 把两个区域的值结合起来用CONTACT String Function
+
+SELECT 
+EnglishProductName as ProductName,
+EnglishDescription as ProductDescription,
+CONTACT(EnglishProductName,'-',EnglishDescription) as ProductNameAndDescription
+
+FROM DimProduct
+
+![image](https://github.com/user-attachments/assets/cd32a93d-2991-47ed-a908-daf03b759efa)
+
+
+
+
