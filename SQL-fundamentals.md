@@ -430,5 +430,49 @@ AS： means accent sensitive. 比如e上法语和英语上有区别，sensitive�
 `From DimProduct`
 `WHERE ProductKey = 555`
 
+### Comparison Operators
+
+![image](https://github.com/user-attachments/assets/5f8f1bbe-56a2-409f-aef1-1f4c2092322d)
+
+### NULL
+
+We can not compare anyting to it. But we can use IS keyword.
+
+![image](https://github.com/user-attachments/assets/19211d92-1e61-4e5b-a4f1-5ff64564eaf8)
+
+![image](https://github.com/user-attachments/assets/bcc2e1f0-b2a5-44b8-a911-290393ff837d)
+
+`SELECT *`
+
+`From DimProduct`
+`Where Class IS NULL`
+
+But if we put "NOT NULL", we have to write that with these keywords instead of the "Not equal to".
+
+Remark: check the column definition to see exactly what you're dealing with before you write those conditions. so we can wirte it like below:
+
+![image](https://github.com/user-attachments/assets/143110e0-8bcf-40b5-8edb-625ec53da761)
+
+`SELECT *`
+
+`From DimProduct`
+`Where Class <> 'H' OR CLASS IS NULL`
+
+### Logical Operator
+
+![image](https://github.com/user-attachments/assets/39f8816b-889b-48ca-8186-89259c4cc4c1)
+
+注意：这里加了*号，后面就return不出来
+
+![image](https://github.com/user-attachments/assets/2c5b12d0-293b-4016-b89a-9b4f1025f125)
+
+删掉*号后，就可以了
+
+![image](https://github.com/user-attachments/assets/7378d098-74da-441a-87bc-4e60656d1251)
+
+
+
+
+
 
 
