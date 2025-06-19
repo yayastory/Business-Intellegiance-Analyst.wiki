@@ -470,7 +470,78 @@ Remark: check the column definition to see exactly what you're dealing with befo
 
 ![image](https://github.com/user-attachments/assets/7378d098-74da-441a-87bc-4e60656d1251)
 
+### Logical Operator-Common Reeors
 
+![image](https://github.com/user-attachments/assets/651a984d-d6d2-44f0-85d6-c2efa2e4a660)
+
+`SELECT `
+
+`EnglishProductName,`
+`EnglishDescription,`
+`Color,`
+`[Status]`
+
+`From DimProduct`
+
+`Where Class <> 'H' OR CLASS IS NULL`
+
+### 增加 AND 条件语句，但是要注意加括号，作为顺序
+
+1.不加括号的返回值
+
+![image](https://github.com/user-attachments/assets/5f630401-8f09-4462-afed-769199d8e6bf)
+
+2.增加括号
+
+![image](https://github.com/user-attachments/assets/beeace49-f136-4fd4-8e51-439013af0045)
+
+### Advanced Logical Operators - IN and BETWEEN
+
+![image](https://github.com/user-attachments/assets/390de8b3-8cb2-4556-999d-59096ac0ebaf)
+
+### IN function的好处是可以直接在句子后面加条件
+
+![image](https://github.com/user-attachments/assets/bcb9aba0-0b62-443d-abcb-571b72ff7f7e)
+
+`SELECT `
+
+
+`EnglishProductName,`
+`EnglishDescription,`
+`Color,`
+`[Status],`
+`Class`
+
+`From DimProduct`
+
+`Where Color IN ('Black','Silver','White','Yellow')`
+
+### 用该条件语句来查找处于某个特殊区间的值
+
+![image](https://github.com/user-attachments/assets/935fb145-5233-4acf-9e67-76062de9e609)
+
+### 用BETWEEN语句来返回特定的值
+
+![image](https://github.com/user-attachments/assets/b1ea9c98-53c7-4f8a-b504-a02f0bb72331)
+
+`SELECT `
+
+`EnglishProductName,`
+`EnglishDescription,`
+`Color,`
+`[Status],`
+`Class,`
+`SafetyStockLevel`
+
+`From DimProduct`
+
+`Where (SafetyStockLevel BETWEEN 500 AND 1000) AND [Status] IS NOT NULL`
+`--Where (SafetyStockLevel >=500 and SafetyStockLevel <=1000) AND [Status] IS NOT NULL`
+`--Where Color IN ('Black','Silver','White','Yellow')`
+
+### Advanced Logical Operators - LIKE
+
+![image](https://github.com/user-attachments/assets/a12df764-0d78-4fbb-93cd-3d3676444027)
 
 
 
