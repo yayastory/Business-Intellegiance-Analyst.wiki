@@ -555,6 +555,32 @@ Remark: check the column definition to see exactly what you're dealing with befo
 
 ![image](https://github.com/user-attachments/assets/e30d9b67-2dc2-405c-8cce-e952a1781548)
 
+### Using CAST to Change the Data Type
+
+![image](https://github.com/user-attachments/assets/d0fdd856-e86e-4bfa-8809-0702bfe87ad5)
+
+![image](https://github.com/user-attachments/assets/f77d1a24-d3e5-43a8-aa17-9ca9080a8083)
+
+### Using a NATIONAL for UNICODE Best Practice
+
+在前面加N 可以告诉SQL也需要查询unicode
+
+## Theory
+
+![image](https://github.com/user-attachments/assets/3983ddbd-1608-489e-9e70-9ac90f4f64a0)
+
+![image](https://github.com/user-attachments/assets/26d72712-77a3-499d-afc7-c2b5980a61f5)
+
+![image](https://github.com/user-attachments/assets/e877d183-2e70-4b65-93fe-7ffa549d3014)
+
+![image](https://github.com/user-attachments/assets/1f9b1a60-31ef-4ef9-b855-9270d38551a6)
+
+![image](https://github.com/user-attachments/assets/84d3f04a-9138-4a72-999d-5974e54ca3c1)
+
+![image](https://github.com/user-attachments/assets/a181b369-d0fc-45aa-9ad4-11edb3d81f16)
+
+![image](https://github.com/user-attachments/assets/9d317334-59d3-49fd-864f-9dbdae9bee6d)
+
 
 
 
