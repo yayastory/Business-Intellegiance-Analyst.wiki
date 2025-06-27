@@ -543,6 +543,17 @@ Remark: check the column definition to see exactly what you're dealing with befo
 
 ![image](https://github.com/user-attachments/assets/a12df764-0d78-4fbb-93cd-3d3676444027)
 
+### 用IIF来创建conditional column
+
+![image](https://github.com/user-attachments/assets/afce5fa5-210e-4543-81c4-4da1a26999e9)
+
+在where那里再写一次
+
+### 用TAB可以format
+
+### Replacing NULL Using IIF, ISNULL and COALESCE
+
+![image](https://github.com/user-attachments/assets/e30d9b67-2dc2-405c-8cce-e952a1781548)
 
 
 
