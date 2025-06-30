@@ -581,6 +581,42 @@ Remark: check the column definition to see exactly what you're dealing with befo
 
 ![image](https://github.com/user-attachments/assets/9d317334-59d3-49fd-864f-9dbdae9bee6d)
 
+![image](https://github.com/user-attachments/assets/11f90a9d-8bcf-415e-8620-c4e9707baa24)
+
+![image](https://github.com/user-attachments/assets/540b259b-2d8c-41c9-9d24-7f1e2556791f)
+
+![image](https://github.com/user-attachments/assets/0077545f-c258-4694-aa39-736324444819)
+
+![image](https://github.com/user-attachments/assets/45ebac52-abca-49a3-92e2-3784c4806a2f)
+
+![image](https://github.com/user-attachments/assets/051c0f9c-5f55-4779-b3e3-e6b07c2e0bbf)
+
+## working with multiple tables
+
+![image](https://github.com/user-attachments/assets/a3e0cf66-787d-492a-b086-4a8e00ceaeb4)
+
+![image](https://github.com/user-attachments/assets/2e0ddeaf-5320-4b2f-af04-75f57bad78b4)
+
+![image](https://github.com/user-attachments/assets/56543595-e131-4dfe-8b94-98fb19e31656)
+
+
+### JOIN
+
+![image](https://github.com/user-attachments/assets/83c93257-02c2-41b5-a25a-fa272dcd2b1b)
+
+![image](https://github.com/user-attachments/assets/311482d0-6bb3-4c4a-96bf-73de544f50fa)
+
+![image](https://github.com/user-attachments/assets/3ac45b68-f829-4bc4-877e-a755cd719e35)
+
+![image](https://github.com/user-attachments/assets/cc4f6763-80f7-4ea6-803a-09baaf166fa4)
+
+![image](https://github.com/user-attachments/assets/c288fe31-baf8-49e6-855c-f0990cc7f8b6)
+
+
+
+
+
+
 
 
 
