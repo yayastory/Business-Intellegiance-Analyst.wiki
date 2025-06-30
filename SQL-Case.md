@@ -4,3 +4,6 @@ Using SQL to answer specific business questions. Help th emarketing team make de
 
 ![image](https://github.com/user-attachments/assets/e7e99925-10e4-4faf-9270-c4087c5539b6)
 
+## 学习文件链接
+https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/Learner%20Files%20-%20SQL%20Case%20Study%20-%20WOWI%20Sales%20Analysis.zip
+
