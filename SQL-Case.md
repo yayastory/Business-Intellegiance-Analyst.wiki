@@ -1,0 +1,1 @@
+Using SQL to answer specific business questions. Help th emarketing team make decisions for a new Haloooween social media campaign. Help the delivery team to make decision for a delivery efficency trial and help onboard a new member of the finance team by analyzing metrics over time. 
