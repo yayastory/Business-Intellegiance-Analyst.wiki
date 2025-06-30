@@ -612,7 +612,7 @@ Remark: check the column definition to see exactly what you're dealing with befo
 
 ![image](https://github.com/user-attachments/assets/c288fe31-baf8-49e6-855c-f0990cc7f8b6)
 
-
+### A Basic INNER JOIN Using Sales and Customers
 
 
 
