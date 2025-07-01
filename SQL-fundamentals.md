@@ -645,6 +645,58 @@ Remark: check the column definition to see exactly what you're dealing with befo
 
 ![image](https://github.com/user-attachments/assets/99c84b26-0760-492f-bc80-262b090b9bfe)
 
+### 回顾operations的顺序
+![image](https://github.com/user-attachments/assets/83d0df07-0f73-42e5-b4b4-0201920569c0)
 
+所有的上述操作主要是给市场部一个名单进行针对性的指示。
 
+### 用INNER JOIN来提出对应的货币名称
+
+![image](https://github.com/user-attachments/assets/6c72fe22-645c-4195-b117-257ed31941a3)
+
+### 用HAVING 语句 然后继续筛选 出对应的（因为之前提取的还包含其他的货币）
+
+用=‘’号
+
+![image](https://github.com/user-attachments/assets/063a6a2d-8a39-40b3-87d0-6b70847de5b5)
+
+`SELECT TOP(100)`
+
+`CONCAT(dc.FirstName,' ',dc.LastName) AS CustomerName,`
+`dc.EmailAddress AS EmailAddress,`
+`SUM(fs.SalesAmount) AS AmountSpent,`
+`dcy.CurrencyName AS CurrencyName`
+
+`FROM FactInternetSales AS fs`
+    `INNER JOIN DimCustomer AS dc`
+    `ON fs.CustomerKey = dc.CustomerKey`
+    `INNER JOIN DimCUrrency as dcy`
+    `ON fs.CurrencyKey = dcy.CurrencyKey`
+
+`GROUP BY dc.FirstName,dc.LastName,dc.EmailAddress,dcy.CurrencyName`
+
+`HAVING dcy.CurrencyName = N'US Dollar'`
+`ORDER BY AmountSpent DESC`
+
+由于有uni code，所以需要在最前面加N
+
+![image](https://github.com/user-attachments/assets/f3bdf02d-b396-443a-9b0a-155e20a8b913)
+
+### 也可以用WHERE 语句来筛选，达到同样的目的
+
+![image](https://github.com/user-attachments/assets/50e83198-f7a1-4555-9073-37613fef1a47)
+
+二者的区别：
+In the first scenario, we were pulling all the rows from FactInternetSales regardsless of their currency, and we are grouping those transactions by currency. For the SQL,engine to go through and group all matching rows takes a lot of processing power. 
+So if we can limit the amount of rows that we are passing into that GROUP function, that's generally going to be better. 
+
+So in the second option, we have limited the number of rows being taken from the FactInternetSales table, meaning that we are only passing US dollar rows to this GROUP BY faction. And that actually means that we can get rid of this currency name grouping all together. And we don't need to select 
+
+![image](https://github.com/user-attachments/assets/a42163f7-3e29-4b56-b164-bd773f93063d)
+
+**Remember that that WHERE Clause comes after the FROM, because it filters the original rows in the table. That means that the rest of our query is dealing with less data, which is going to make it faster. **
+
+**The HAVING clause comes after the GROUP BY because it is used to filter the grouped rows, but putting the currency filter therte would make our query slower**. 
+
+### INNER JOIN  不起作用的时候
 
