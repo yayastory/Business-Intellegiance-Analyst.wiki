@@ -614,8 +614,36 @@ Remark: check the column definition to see exactly what you're dealing with befo
 
 ### A Basic INNER JOIN Using Sales and Customers
 
+![image](https://github.com/user-attachments/assets/361d4982-c804-4cad-b97d-4638cf4e63eb)
 
+改了下名，显得更为简洁
 
+![image](https://github.com/user-attachments/assets/d98dc2b6-b396-4c5b-97b9-f365d3bc5fec)
+
+注意：后面几排都没有，号，以及第一排要删除*号
+
+`SELECT *`
+`FROM FactInternetSales AS fs`
+    `INNER JOIN DimCustomer AS dc`
+     `ON fs.CustomerKey = dc.CustomerKey`
+
+### 用CONCAT()来提取想要的内容并合并
+
+注意单引号里的有一个空格
+
+![image](https://github.com/user-attachments/assets/195c9853-b4ce-410c-b05e-3076d37da651)
+
+### 用GROUP BY()对筛选出的内容进行分组，并且用SUM进行合计
+
+注意：我这里没写SUM的时候，只用group by然后什么都没有写出来，但是用了SUM才显示
+
+![image](https://github.com/user-attachments/assets/02645407-8854-41fe-a7b9-c8f50801d2ab)
+
+![image](https://github.com/user-attachments/assets/44d6fe9f-d5e4-42a8-978c-e367223afd9e)
+
+### 用TOP（100）来选出最高的100个，用ORDER BY（）DESC 根据花费的钱排序之前
+
+![image](https://github.com/user-attachments/assets/99c84b26-0760-492f-bc80-262b090b9bfe)
 
 
 
