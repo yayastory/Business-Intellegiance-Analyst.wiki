@@ -700,3 +700,23 @@ So in the second option, we have limited the number of rows being taken from the
 
 ### INNER JOIN  不起作用的时候
 
+![image](https://github.com/user-attachments/assets/2bd04e21-4780-4a43-8240-95e66691a8ee)
+
+`SELECT  `
+
+    `dp.EnglishProductName AS ProductName,`
+    `dp.Color AS ProductColor,`
+    `dp.Size AS ProductSize,`
+    `SUM(fs.SalesAmount) AS SalesAmount`
+
+
+`FROM FactInternetSales AS fs`
+   `INNER JOIN  DimProduct AS dp`
+   `ON fs.ProductKey = dp.ProductKey`
+
+`WHERE dp.Status = N'Current'`
+
+`GROUP BY dp.EnglishProductName,Color,Size`
+
+`ORDER BY SalesAmount DESC`
+
