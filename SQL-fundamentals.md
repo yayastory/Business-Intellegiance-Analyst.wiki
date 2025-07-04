@@ -716,7 +716,83 @@ So in the second option, we have limited the number of rows being taken from the
 
 `WHERE dp.Status = N'Current'`
 
-`GROUP BY dp.EnglishProductName,Color,Size`
+`GROUP BY dp.EnglishProductName,dp.Color,dp.Size`
 
 `ORDER BY SalesAmount DESC`
+
+![image](https://github.com/user-attachments/assets/2944533f-764f-4ed5-9e6d-d51f379c5b5b)
+
+### RIGHT JOIN
+把所有是NULL的变成0.
+
+![image](https://github.com/user-attachments/assets/722371c1-9e4a-408c-a690-993c8c8d480a)
+
+### LEFT JOIN
+
+![image](https://github.com/user-attachments/assets/73afb52b-31a2-4c0e-a8f3-86b0d1516a84)
+
+![image](https://github.com/user-attachments/assets/0be3b843-7ff0-4e3d-9192-12a36e9e71da)
+
+### Bridge Tables for Many-to-many Relationships
+
+![image](https://github.com/user-attachments/assets/dd861b18-7d15-4a2b-a5f1-dcd522928d83)
+
+![image](https://github.com/user-attachments/assets/e6c74d76-71cb-4461-8ab7-de8bb6442f9e)
+
+`SELECT `
+    `fs.SalesOrderNumber AS InvoiceNumber,`
+    `fs.SalesOrderLineNumber AS InvoiceLineNumber,`
+    `dsr.SalesReasonReasonType AS SalesReason,`
+    `fs.SalesAmount AS SalesAmount`
+
+
+`FROM FactInternetSales AS fs`
+    `INNER JOIN FactInternetSalesReason AS fsr `
+    `ON fs.SalesOrderNumber = fsr.SalesOrderNumber AND fs.SalesOrderLineNumber = fsr.SalesOrderLineNumber`
+    `INNER JOIN DimSalesReason AS dsr `
+    `ON fsr.SalesReasonKey = dsr.SalesReasonKey`
+`WHERE fs.SalesOrderNumber = N'SO51178'`
+
+**注意重复数据**
+
+![image](https://github.com/user-attachments/assets/62d953de-e36d-41ea-b170-e96758663f4f)
+
+From the above pic, we have some overlap between sales reasons, so our advice would be document this and call it out when you havd over the results.
+It is really helpful to understand the structure of the data and to use the diagram to help you to do that. And most importantly, bu understanding your data you will be able to more clearly communicate what it means and any complexities associated with it.  
+
+`SELECT `
+    `--fs.SalesOrderNumber AS InvoiceNumber,`
+    `--fs.SalesOrderLineNumber AS InvoiceLineNumber,`
+    `dsr.SalesReasonReasonType AS SalesReason,`
+    `SUM(fs.SalesAmount) AS SalesAmount`
+
+
+`FROM FactInternetSales AS fs`
+    `INNER JOIN FactInternetSalesReason AS fsr `
+    `ON fs.SalesOrderNumber = fsr.SalesOrderNumber AND fs.SalesOrderLineNumber = fsr.SalesOrderLineNumber`
+    `INNER JOIN DimSalesReason AS dsr `
+    `ON fsr.SalesReasonKey = dsr.SalesReasonKey`
+`--WHERE fs.SalesOrderNumber = N'SO51178'`
+`GROUP BY dsr.SalesReasonReasonType`
+
+![image](https://github.com/user-attachments/assets/af34d162-bf6f-4b81-8a3a-9b4f2cb7f568)
+
+## Appending Data with a UNION
+
+### union
+![image](https://github.com/user-attachments/assets/77cd25ef-2b3f-4b03-9e95-bea06ab7de95)
+
+### UNION ALL
+![image](https://github.com/user-attachments/assets/818c7773-b5cc-41d8-828b-bbad8327f1ff)
+
+### Creating A UNION between Internet and Reseller Sales
+
+![image](https://github.com/user-attachments/assets/e12136a5-6561-4a40-b45f-c2f67c8a5d28)
+
+### Identifying the Source of Each UNION Row
+
+
+
+
+
 
