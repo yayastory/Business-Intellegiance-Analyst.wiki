@@ -791,8 +791,19 @@ It is really helpful to understand the structure of the data and to use the diag
 
 ### Identifying the Source of Each UNION Row
 
+### Creating a UNION between Internet and Reseller Sales
+
+`SELECT *`
 
 
+`FROM FactInternetSales AS fs`
+    `INNER JOIN DimProduct AS dp `
+    `ON fs.ProductKey = dp.ProductKey`
+    `INNER JOIN DimProductSubcategory AS dpsc `
+    `ON dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey`
+    `INNER JOIN DimProductSubcategory AS dpc `
+    `ON dpsc.ProductCategoryKey= dpc.ProductCategoryKey`
+    `INNER JOIN DimSalesTerritory AS dst `
+    `ON fs,`
 
-
-
+还没写完
