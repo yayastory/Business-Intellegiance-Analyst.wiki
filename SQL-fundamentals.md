@@ -806,4 +806,325 @@ It is really helpful to understand the structure of the data and to use the diag
     `INNER JOIN DimSalesTerritory AS dst `
     `ON fs,`
 
-还没写完
+![image](https://github.com/user-attachments/assets/c64ea315-f744-4d15-93f8-ba4a078f0b2d)
+
+`SELECT `
+
+    `fs.SalesOrderNumber AS InvoiceNumber,`
+    `fs.SalesOrderLineNumber AS InvoiceLineNumber,`
+    `fs.OrderDate AS OrderDate,`
+    `fs.SalesAmount AS SalesAmount,`
+    `fs.TaxAmt AS TaxAmount,`
+    `fs.Freight AS FreightAmount,`
+    `fs.OrderQuantity AS Quantity,`
+
+    `dp.EnglishProductName AS ProductName,`
+
+    `dpsc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dpc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dst.SalesTerritoryCountry AS Country,`
+    `dst.SalesTerritoryRegion AS Region,`
+
+    `dpr.EnglishPromotionName AS PromotionName,`
+    `dpr.EnglishPromotionType AS PromotionType,`
+    `dpr.EnglishPromotionCategory AS PromotionCategory,`
+
+    `dcy.CurrencyName AS Currency`
+
+
+`FROM FactInternetSales AS fs`
+    `INNER JOIN DimProduct AS dp `
+    `ON fs.ProductKey = dp.ProductKey`
+    `INNER JOIN DimProductSubcategory AS dpsc `
+    `ON dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey`
+    `INNER JOIN DimProductSubcategory AS dpc `
+    `ON dpsc.ProductCategoryKey= dpc.ProductCategoryKey`
+    `INNER JOIN DimSalesTerritory AS dst `
+    `ON fs.SalesTerritoryKey = dst.SalesTerritoryKey`
+    `INNER JOIN DimPromotion AS dpr `
+    `ON fs.PromotionKey = dpr.PromotionKey`
+    `INNER JOIN DimCurrency AS dcy`
+    `ON fs.CurrencyKey = dcy.CurrencyKey`
+
+`WHERE YEAR(OrderDate) IN (2012,2013)`
+
+下一步要做的是建立另一个完全一样的查询，但是来源又是另一个地方。
+
+上下两个表一模一样，只是中间加了个UNION，以及来源不一样
+
+![image](https://github.com/user-attachments/assets/b1c44851-1b98-40bc-a401-0b63704134c5)
+
+需要的查询的内容不一样，那么就在原先的表上自己加一个，另一个相匹配在来源2里增加
+
+![image](https://github.com/user-attachments/assets/33c7fb3a-4887-4ef0-8d84-b221b59a6c4f)
+
+`SELECT `
+    `-- sALES AND PROMO SUMMARY FROM INTERNET SALES`
+    `fs.SalesOrderNumber AS InvoiceNumber,`
+    `fs.SalesOrderLineNumber AS InvoiceLineNumber,`
+    `fs.OrderDate AS OrderDate,`
+    `fs.SalesAmount AS SalesAmount,`
+    `fs.TaxAmt AS TaxAmount,`
+    `fs.Freight AS FreightAmount,`
+    `fs.OrderQuantity AS Quantity,`
+
+    `dp.EnglishProductName AS ProductName,`
+
+    `dpsc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dpc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dst.SalesTerritoryCountry AS Country,`
+    `dst.SalesTerritoryRegion AS Region,`
+
+    `dpr.EnglishPromotionName AS PromotionName,`
+    `dpr.EnglishPromotionType AS PromotionType,`
+    `dpr.EnglishPromotionCategory AS PromotionCategory,`
+
+    `dcy.CurrencyName AS Currency,`
+
+    `'web' AS Source`
+
+
+`FROM FactInternetSales AS fs`
+    `INNER JOIN DimProduct AS dp `
+    `ON fs.ProductKey = dp.ProductKey`
+    `INNER JOIN DimProductSubcategory AS dpsc `
+    `ON dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey`
+    `INNER JOIN DimProductSubcategory AS dpc `
+    `ON dpsc.ProductCategoryKey= dpc.ProductCategoryKey`
+    `INNER JOIN DimSalesTerritory AS dst `
+    `ON fs.SalesTerritoryKey = dst.SalesTerritoryKey`
+    `INNER JOIN DimPromotion AS dpr `
+    `ON fs.PromotionKey = dpr.PromotionKey`
+    `INNER JOIN DimCurrency AS dcy`
+    `ON fs.CurrencyKey = dcy.CurrencyKey`
+
+`WHERE YEAR(OrderDate) IN (2012,2013)`
+
+
+
+
+`UNION`
+
+
+
+`SELECT `
+`-- SALES AND PROMO SUMMARY FROM RESELLER SALES`
+    `fs.SalesOrderNumber AS InvoiceNumber,`
+    `fs.SalesOrderLineNumber AS InvoiceLineNumber,`
+    `fs.OrderDate AS OrderDate,`
+    `fs.SalesAmount AS SalesAmount,`
+    `fs.TaxAmt AS TaxAmount,`
+    `fs.Freight AS FreightAmount,`
+    `fs.OrderQuantity AS Quantity,`
+
+    `dp.EnglishProductName AS ProductName,`
+
+    `dpsc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dpc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dst.SalesTerritoryCountry AS Country,`
+    `dst.SalesTerritoryRegion AS Region,`
+
+    `dpr.EnglishPromotionName AS PromotionName,`
+    `dpr.EnglishPromotionType AS PromotionType,`
+    `dpr.EnglishPromotionCategory AS PromotionCategory,`
+
+    `dcy.CurrencyName AS Currency,`
+
+    `dr.ResellerName AS Source`
+`--from above, we can see we have more column than we did in the first, and we said in order to use the UNION we need the same number, so what we need to do is to make the first query also has a column named Source`
+
+
+`FROM FactResellerSales AS fs`
+    `INNER JOIN DimProduct AS dp `
+    `ON fs.ProductKey = dp.ProductKey`
+    `INNER JOIN DimProductSubcategory AS dpsc `
+    `ON dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey`
+    `INNER JOIN DimProductSubcategory AS dpc `
+    `ON dpsc.ProductCategoryKey= dpc.ProductCategoryKey`
+    `INNER JOIN DimSalesTerritory AS dst `
+    `ON fs.SalesTerritoryKey = dst.SalesTerritoryKey`
+    `INNER JOIN DimPromotion AS dpr `
+    `ON fs.PromotionKey = dpr.PromotionKey`
+    `INNER JOIN DimCurrency AS dcy`
+    `ON fs.CurrencyKey = dcy.CurrencyKey`
+    `INNER JOIN DimReseller AS dr `
+    `ON fs.ResellerKey = dr.ResellerKey`
+
+`WHERE YEAR(OrderDate) IN (2012,2013)`
+
+### Using ORDER BY with a UNION
+
+ORDER BY只在放在最后的final table后面
+
+![image](https://github.com/user-attachments/assets/80e9150d-7df3-48f1-ada9-74df8673e810)
+
+## Other Types of JOIN
+
+### SELF JOIN
+
+![image](https://github.com/user-attachments/assets/b6c1e15d-3e01-429c-9ed6-d60f04aede81)
+
+### CROSS JOIN
+
+![image](https://github.com/user-attachments/assets/a09fe18d-9b5d-4a93-b0e0-48db0342a434)
+
+### 创建view
+开头：
+![image](https://github.com/user-attachments/assets/a1619689-266f-4d10-aa4e-56cbd20a098d)
+结尾：
+![image](https://github.com/user-attachments/assets/07d96b41-c1a4-4dfa-8c1f-776efee35571)
+
+这里写上解释，可以告诉别人这个查询是干什么的。
+
+**但是如果creat 了view，就不能再用order by语句了，需要删除**。
+
+![image](https://github.com/user-attachments/assets/c2ecf0b7-5a91-438f-a8bc-297a0625c55d)
+
+`CREATE VIEW vwOrderALL`
+`AS`
+`--Combined summary of sales and promo from both Internet Sales and Reseller Sales in 2012 and 2013.`
+
+`SELECT `
+    `-- sALES AND PROMO SUMMARY FROM INTERNET SALES`
+    `fs.SalesOrderNumber AS InvoiceNumber,`
+    `fs.SalesOrderLineNumber AS InvoiceLineNumber,`
+    `fs.OrderDate AS OrderDate,`
+    `fs.SalesAmount AS SalesAmount,`
+    `fs.TaxAmt AS TaxAmount,`
+    `fs.Freight AS FreightAmount,`
+    `fs.OrderQuantity AS Quantity,`
+
+    `dp.EnglishProductName AS ProductName,`
+    `dp.Status AS [Status],`
+
+    `dpsc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dpc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dst.SalesTerritoryCountry AS Country,`
+    `dst.SalesTerritoryRegion AS Region,`
+
+    `dpr.EnglishPromotionName AS PromotionName,`
+    `dpr.EnglishPromotionType AS PromotionType,`
+    `dpr.EnglishPromotionCategory AS PromotionCategory,`
+
+    `dcy.CurrencyName AS Currency,`
+
+    `'web' AS Source`
+
+
+`FROM FactInternetSales AS fs`
+    `INNER JOIN DimProduct AS dp `
+    `ON fs.ProductKey = dp.ProductKey`
+    `INNER JOIN DimProductSubcategory AS dpsc `
+    `ON dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey`
+    `INNER JOIN DimProductSubcategory AS dpc `
+    `ON dpsc.ProductCategoryKey= dpc.ProductCategoryKey`
+    `INNER JOIN DimSalesTerritory AS dst `
+    `ON fs.SalesTerritoryKey = dst.SalesTerritoryKey`
+    `INNER JOIN DimPromotion AS dpr `
+    `ON fs.PromotionKey = dpr.PromotionKey`
+    `INNER JOIN DimCurrency AS dcy`
+    `ON fs.CurrencyKey = dcy.CurrencyKey`
+
+`WHERE YEAR(OrderDate) IN (2012,2013)`
+
+
+
+
+`UNION`
+
+
+
+`SELECT `
+`-- SALES AND PROMO SUMMARY FROM RESELLER SALES`
+    `fs.SalesOrderNumber AS InvoiceNumber,`
+    `fs.SalesOrderLineNumber AS InvoiceLineNumber,`
+    `fs.OrderDate AS OrderDate,`
+    `fs.SalesAmount AS SalesAmount,`
+    `fs.TaxAmt AS TaxAmount,`
+    `fs.Freight AS FreightAmount,`
+    `fs.OrderQuantity AS Quantity,`
+
+    `dp.EnglishProductName AS ProductName,`
+    `dp.Status AS [Status],`
+    `dpsc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dpc.EnglishProductSubcategoryName AS ProductSubCategory,`
+
+    `dst.SalesTerritoryCountry AS Country,`
+    `dst.SalesTerritoryRegion AS Region,`
+
+    `dpr.EnglishPromotionName AS PromotionName,`
+    `dpr.EnglishPromotionType AS PromotionType,`
+    `dpr.EnglishPromotionCategory AS PromotionCategory,`
+
+    `dcy.CurrencyName AS Currency,`
+
+    `dr.ResellerName AS Source`
+`--from above, we can see we have more column than we did in the first, and we said in order to use the UNION we need the same number, so what we need to do is to make the first query also has a column named Source`
+
+
+`FROM FactResellerSales AS fs`
+    `INNER JOIN DimProduct AS dp `
+    `ON fs.ProductKey = dp.ProductKey`
+    `INNER JOIN DimProductSubcategory AS dpsc `
+    `ON dp.ProductSubcategoryKey = dpsc.ProductSubcategoryKey`
+    `INNER JOIN DimProductSubcategory AS dpc `
+    `ON dpsc.ProductCategoryKey= dpc.ProductCategoryKey`
+    `INNER JOIN DimSalesTerritory AS dst `
+    `ON fs.SalesTerritoryKey = dst.SalesTerritoryKey`
+    `INNER JOIN DimPromotion AS dpr `
+    `ON fs.PromotionKey = dpr.PromotionKey`
+    `INNER JOIN DimCurrency AS dcy`
+    `ON fs.CurrencyKey = dcy.CurrencyKey`
+    `INNER JOIN DimReseller AS dr `
+    `ON fs.ResellerKey = dr.ResellerKey`
+
+`WHERE YEAR(OrderDate) IN (2012,2013)`
+
+`--need to delete the below if you create view:`
+`--ORDER BY OrderDate DESC`
+
+`GO`
+
+创建view的好处是，可以在新的query里查询已经创建好的内容，直接进行查询：
+
+![image](https://github.com/user-attachments/assets/6bfb39a2-59e6-4a17-a997-e19666f6152f)
+
+总结：views allow us to save important queries directly in the database.Bear in mind that you shouldn't be trying to create a new view for every piece of analysis that you are doing. It is important that we aim for one version of the truth, and so having a small number of centralized views that help feed all of our analysis is going to help us do that. 
+
+## Creating Dynamic Results Using Subqueries
+
+例子:choose the data from the most recent date in the database,
+
+![image](https://github.com/user-attachments/assets/08e773d9-2705-4cb6-a30f-395c4be1646e)
+
+`SELECT`
+  `InvoiceNumber,`
+  `InvoiceLineNumber,`
+  `OrderDate,`
+  `SalesAmount,`
+  `ProductName,`
+  `ProductSubCategory`
+
+`FROM vwOrdersAll`
+
+`WHERE OrderDate = (SELECT MAX(OrderDate) FROM vwOrdersAll)`
+
+![image](https://github.com/user-attachments/assets/5c2a96b3-5de3-4027-acf8-ae25aa630a9e)
+
+### 练习
+
+![image](https://github.com/user-attachments/assets/0c7c1d0b-1d8f-41bf-86fa-32dd5a258775)
+
+![image](https://github.com/user-attachments/assets/e4d799cd-4728-4f81-b460-a9b9e47f9cf1)
+
+
+
