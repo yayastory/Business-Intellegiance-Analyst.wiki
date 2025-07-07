@@ -1126,5 +1126,10 @@ ORDER BY只在放在最后的final table后面
 
 ![image](https://github.com/user-attachments/assets/e4d799cd-4728-4f81-b460-a9b9e47f9cf1)
 
+![image](https://github.com/user-attachments/assets/366997b3-208f-43ee-a6ff-7b83279a4124)
+
+![image](https://github.com/user-attachments/assets/bfb1cc8a-e0e0-423e-af87-bf9d67758c33)
+
+# Advanced Functions and Queries
 
 
