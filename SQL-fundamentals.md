@@ -1132,4 +1132,108 @@ ORDER BY只在放在最后的final table后面
 
 # Advanced Functions and Queries
 
+### Connecting to SQL Server from Power BI
+
+![image](https://github.com/user-attachments/assets/2863df16-8ece-475f-85c9-88b3e36e6c67)
+
+![image](https://github.com/user-attachments/assets/ae8ff0c9-364c-434b-8212-ec870b581f5f)
+
+![image](https://github.com/user-attachments/assets/4f6cf4f3-fbd6-410e-aa5f-0f563d16cbf4)
+
+![image](https://github.com/user-attachments/assets/5304c587-963f-49f9-b163-3fbf4af61168)
+
+### Connecting to SQL from Tableau
+
+![image](https://github.com/user-attachments/assets/3bbdf54d-ef4c-45ed-a99f-64f57ec234c1)
+
+![image](https://github.com/user-attachments/assets/5fa714de-1cf2-4ead-bc7e-d7d8971bdc02)
+
+![image](https://github.com/user-attachments/assets/481aaa3f-3892-47d7-8275-61c53d5a4ec0)
+
+![image](https://github.com/user-attachments/assets/24b5b9c4-a827-47b1-8f07-5fea3e838dfb)
+
+### Connecting to SQL Server from Excel
+
+![image](https://github.com/user-attachments/assets/3df9fc9e-e976-4fa0-88b8-66eeff5254d8)
+
+![image](https://github.com/user-attachments/assets/0e9634ab-9a35-44a6-b093-719e3f8d08fa)
+
+![image](https://github.com/user-attachments/assets/6de2386e-a36b-4f44-88cd-56075cb2c297)
+
+![image](https://github.com/user-attachments/assets/7a1e3c02-1153-4725-9619-ccb10ccd3465)
+
+![image](https://github.com/user-attachments/assets/f12753f2-ba3e-476f-8f0e-57ec6dd84328)
+
+### Using CUBE to Return Subtotals and Totals
+
+如果不适用CUBE，那么返回的查询结果是并没有根据地区来做sum的，
+
+![image](https://github.com/user-attachments/assets/a7cedae5-e1fa-44ac-8feb-35c7877a47e3)
+
+因此用CUBE，来分别做sum
+
+![image](https://github.com/user-attachments/assets/39e516e2-03b4-4cb5-a484-3d50a7572a8b)
+
+### Using ROLLUP to Return Subtotals and Totals
+
+如果碰到带有次层级的数据，那么就需要用ROLLUP，否则就会有重复的数据或者sub total计算出来的数据。
+
+![image](https://github.com/user-attachments/assets/98b36ae4-d8c9-4893-8c56-ff29de8d70ab)
+
+### Common Scenario Percent of total
+
+案例：计算每个零售商的销售额占比总销售额是多少
+
+1.查询每个销售商的销售额是多少
+
+![image](https://github.com/user-attachments/assets/5d7812d1-7495-43f0-a129-38113c27d406)
+
+2.计算总的销售额
+
+![image](https://github.com/user-attachments/assets/3f1be14d-a656-440d-8613-ade32af433f3)
+
+3.计算占比
+
+![image](https://github.com/user-attachments/assets/fb024f41-da34-45f9-9c05-a289273697db)
+
+### Introducing the Finance Schema
+
+![image](https://github.com/user-attachments/assets/d88291c5-08e9-4361-8af8-a3d8c7a3b882)
+
+步骤：
+
+![image](https://github.com/user-attachments/assets/d180fe60-6eec-4609-922a-e68977b47133)
+
+练习：
+
+![image](https://github.com/user-attachments/assets/7e180df8-ee94-42ba-97f2-78b121339562)
+
+![image](https://github.com/user-attachments/assets/df7013d8-ba3c-45ce-80bf-a2ff39a85b86)
+
+2.
+
+![image](https://github.com/user-attachments/assets/c603203a-061d-463f-9f86-e0d889825bea)
+
+步骤：
+（1）Return just the account description and the amount from each row in the fact table.
+
+![image](https://github.com/user-attachments/assets/adebfa09-5c4b-4303-96a2-1812ee6a87ba)
+
+(2)need to join the organization dimension table.
+
+![image](https://github.com/user-attachments/assets/63d2f7d8-db3b-4bc0-8d5e-372a88d4d67c)
+
+![image](https://github.com/user-attachments/assets/6cc67a9e-4b3a-46bb-a976-cbf8e3d0c4ad)
+
+然后开始计算总数和占比
+
+![image](https://github.com/user-attachments/assets/b7509de9-33e7-4cad-a856-d948b792c80b)
+
+![image](https://github.com/user-attachments/assets/5e1340ba-fa37-40d9-b2cc-2898990a1db5)
+
+
+
+
+
+
 
