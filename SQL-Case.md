@@ -13,4 +13,13 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/SQL%20case
 
 <img width="286" height="289" alt="image" src="https://github.com/user-attachments/assets/d6339f55-918f-4c2b-ade8-9883a41dd143" />
 
-看是否是敏感数据
+### 看是否是敏感数据
+
+<img width="603" height="311" alt="image" src="https://github.com/user-attachments/assets/7268cc01-ca3b-4d13-b0a5-d7d0facfc22f" />
+
+### Lineage key代表数据上一次是什么时候更新的
+
+<img width="1652" height="728" alt="image" src="https://github.com/user-attachments/assets/845315ac-20f2-4fe2-b1dc-84d48f7c7b42" />
+
+### Customer Data
+In the customer dimension, the category column tells us that each of our customers is a novelty shop.
