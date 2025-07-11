@@ -9,4 +9,8 @@ https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/Learner%20
 
 https://github.com/yayastory/Business-Intellegiance-Analyst/blob/main/SQL%20case.txt
 
+### 用count(*)看总的有多少条数据
 
+<img width="286" height="289" alt="image" src="https://github.com/user-attachments/assets/d6339f55-918f-4c2b-ade8-9883a41dd143" />
+
+看是否是敏感数据
